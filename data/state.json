@@ -61,7 +61,7 @@
   "tour-pga-401850978": "2026-11-02",
   "pick-wedge-recommend-intermediate": "2026-11-28",
   "pick-iron-recommend-pro": "2026-11-27",
-  "pick-womens-utility-recommend-pro": "2026-11-03",
+  "pick-womens-utility-recommend-pro": "2026-11-29",
   "pick-wedge-recommend-advanced": "2026-11-03",
   "pick-golf-ball-compare-beginner": "2026-11-03",
   "pick-wedge-recommend-pro": "2026-11-04",
@@ -1498,6 +1498,15 @@
    "format": "reel",
    "mediaId": "18100790297118371",
    "permalink": "https://www.instagram.com/reel/DgS438whR25/"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "pick-womens-utility-recommend-pro",
+   "kind": "pick",
+   "category": "utility",
+   "format": "reel",
+   "mediaId": "18103781693546557",
+   "permalink": "https://www.instagram.com/reel/DgTI7HiCFxg/"
   }
  ],
  "lastGearKind": "pick"
