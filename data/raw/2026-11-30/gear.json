@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T18:49:23.104Z",
+ "fetchedAt": "2026-11-29T21:06:18.414Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -9163,10 +9163,10 @@
     "핫메탈·투어와 다른 모델"
    ],
    "pick": {
-    "title": "미즈노 JPX-923 포지드 카본 아이언 8개 세트 정품, R, 그라파이트",
-    "price": 1213980,
+    "title": "미즈노코리아 JPX923 단조 경량스틸 7아이언 (5-9PS / NSPRO950)",
+    "price": 899000,
     "rocket": false,
-    "checked": "2026-11-17"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -11596,10 +11596,10 @@
     "같은 계열 Vx(단조 캐비티)·Hx(중공) 따로 있음 — 상품명 확인"
    ],
    "pick": {
-    "title": "혼마 투어월드 TW767 Px 아이언 7개 세트 2025년",
-    "price": 1167500,
+    "title": "혼마 TW767 PX 아이언 카본 7개 2025",
+    "price": 925600,
     "rocket": false,
-    "checked": "2026-11-19"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -11613,10 +11613,10 @@
     "같은 계열 CB·MB·프로 따로 있음 — 상품명 확인"
    ],
    "pick": {
-    "title": "[젠더 쇼플리 사용 아이언][주문제작]2024 캘러웨이 APEX TCB OIL RAW 스틸 아이언세트[남성용][7i#4~10번][DYNAMIC GOLD TI], 상세 설명 참조, 옵션:EX TI X100",
-    "price": 1784990,
+    "title": "[젠더 쇼플리 사용 아이언][주문제작]2024 캘러웨이 APEX TCB OIL RAW 스틸 아이언세트[남성용][7i#4~10번][KBS TOUR]",
+    "price": 1690000,
     "rocket": false,
-    "checked": "2026-11-24"
+    "checked": "2026-11-30"
    }
   },
   {

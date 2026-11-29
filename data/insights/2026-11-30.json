@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "capturedAt": "2026-11-29T18:52:03.565Z",
+ "capturedAt": "2026-11-29T21:08:35.823Z",
  "account": {
   "followers": 4,
-  "mediaCount": 160,
+  "mediaCount": 161,
   "username": "choicegolfgear",
-  "reach": 553,
+  "reach": 671,
   "profile_views": 1,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-11-29",
-   "reach": 108,
+   "reach": 219,
    "profile_views": 0,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "17915059011571375",
-   "at": "2026-11-29T18:50:51+0000",
+   "id": "18118264981845045",
+   "at": "2026-11-29T21:07:39+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgVg2cxIMwz/",
-   "post": "compare-driver-2026-11-30",
-   "kind": "compare",
-   "category": "driver",
+   "permalink": "https://www.instagram.com/reel/DgVwguCBQUG/",
+   "post": "pick-wedge-recommend-pro",
+   "kind": "pick",
+   "category": "wedge",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "17915059011571375",
+   "at": "2026-11-29T18:50:51+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgVg2cxIMwz/",
+   "post": "compare-driver-2026-11-30",
+   "kind": "compare",
+   "category": "driver",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 111,
+   "views": 121,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4838,
+   "ig_reels_video_view_total_time": 532260,
+   "reels_skip_rate": 56.8,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -663,26 +686,6 @@
    "ig_reels_avg_watch_time": 2601,
    "ig_reels_video_view_total_time": 145659,
    "reels_skip_rate": 83.9
-  },
-  {
-   "id": "18063491444579234",
-   "at": "2026-11-20T04:09:03+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df8wy9KlbWu/",
-   "post": "compare-launch-2026-11-20",
-   "kind": "compare",
-   "category": "launch",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 35,
-   "views": 36,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2036,
-   "ig_reels_video_view_total_time": 71272,
-   "reels_skip_rate": 82.9
   }
  ]
 }
