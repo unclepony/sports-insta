@@ -62,7 +62,7 @@
   "pick-wedge-recommend-intermediate": "2026-11-28",
   "pick-iron-recommend-pro": "2026-11-27",
   "pick-womens-utility-recommend-pro": "2026-11-29",
-  "pick-wedge-recommend-advanced": "2026-11-03",
+  "pick-wedge-recommend-advanced": "2026-11-29",
   "pick-golf-ball-compare-beginner": "2026-11-03",
   "pick-wedge-recommend-pro": "2026-11-04",
   "pick-golf-ball-compare-intermediate": "2026-11-04",
@@ -1507,6 +1507,15 @@
    "format": "reel",
    "mediaId": "18103781693546557",
    "permalink": "https://www.instagram.com/reel/DgTI7HiCFxg/"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "pick-wedge-recommend-advanced",
+   "kind": "pick",
+   "category": "wedge",
+   "format": "reel",
+   "mediaId": "18657074902001598",
+   "permalink": "https://www.instagram.com/reel/DgT6Lm_Romx/"
   }
  ],
  "lastGearKind": "pick"
