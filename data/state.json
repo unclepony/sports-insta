@@ -11,7 +11,7 @@
   "clip-t-iron-recommend-0": "2026-10-20",
   "tips-iron": "2026-11-11",
   "pick-driver-recommend-2026-intermediate": "2026-11-19",
-  "compare-putter": "2026-11-11",
+  "compare-putter": "2026-12-03",
   "tips-wedge": "2026-11-11",
   "pick-driver-recommend-2026-advanced": "2026-11-20",
   "compare-wedge": "2026-11-12",
@@ -1598,7 +1598,16 @@
    "format": "reel",
    "mediaId": "18085642274349507",
    "permalink": "https://www.instagram.com/reel/DgcdGKDFehz/"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "compare-putter-2026-12-03",
+   "kind": "compare",
+   "category": "putter",
+   "format": "reel",
+   "mediaId": "18093387935311162",
+   "permalink": "https://www.instagram.com/reel/DgdMN3vhweg/"
   }
  ],
- "lastGearKind": "pick"
+ "lastGearKind": "compare"
 }
