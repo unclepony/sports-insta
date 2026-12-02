@@ -101,7 +101,8 @@
   "pick-womens-iron-recommend-pro": "2026-11-18",
   "pick-golf-shoes-recommend-beginner": "2026-11-18",
   "tour-lpga-401835177": "2026-11-23",
-  "tour-pga-401850981": "2026-11-24"
+  "tour-pga-401850981": "2026-11-24",
+  "clip-t-driver-recommend-2026-2": "2026-12-02"
  },
  "history": [
   {
@@ -1588,6 +1589,15 @@
    "format": "reel",
    "mediaId": "18151805053600455",
    "permalink": "https://www.instagram.com/reel/DgZ7gv_BfYi/"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "clip-t-driver-recommend-2026-2",
+   "kind": "clip",
+   "category": "driver-recommend-2026",
+   "format": "reel",
+   "mediaId": "18085642274349507",
+   "permalink": "https://www.instagram.com/reel/DgcdGKDFehz/"
   }
  ],
  "lastGearKind": "pick"

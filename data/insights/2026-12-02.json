@@ -1,9 +1,9 @@
 {
  "date": "2026-12-02",
- "capturedAt": "2026-12-02T08:15:33.843Z",
+ "capturedAt": "2026-12-02T11:33:56.384Z",
  "account": {
   "followers": 4,
-  "mediaCount": 166,
+  "mediaCount": 167,
   "username": "choicegolfgear",
   "reach": 114,
   "profile_views": 1,
@@ -21,6 +21,29 @@
   }
  },
  "posts": [
+  {
+   "id": "18085642274349507",
+   "at": "2026-12-02T11:32:37+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgcdGKDFehz/",
+   "post": "clip-t-driver-recommend-2026-2",
+   "kind": "clip",
+   "category": "driver-recommend-2026",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0,
+   "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
   {
    "id": "18151805053600455",
    "at": "2026-12-01T12:00:44+0000",
@@ -666,26 +689,6 @@
    "ig_reels_avg_watch_time": 4993,
    "ig_reels_video_view_total_time": 579236,
    "reels_skip_rate": 69.8
-  },
-  {
-   "id": "18140140756647579",
-   "at": "2026-11-21T19:55:32+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgBB5HliGbV/",
-   "post": "pick-utility-recommend-intermediate",
-   "kind": "pick",
-   "category": "utility",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 119,
-   "views": 129,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3265,
-   "ig_reels_video_view_total_time": 388616,
-   "reels_skip_rate": 69.7
   }
  ]
 }
