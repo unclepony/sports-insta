@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
- "capturedAt": "2026-12-01T22:00:57.187Z",
+ "capturedAt": "2026-12-02T08:15:33.843Z",
  "account": {
   "followers": 4,
   "mediaCount": 166,
   "username": "choicegolfgear",
-  "reach": 445,
+  "reach": 114,
   "profile_views": 1,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-01",
-   "reach": 113,
+   "reach": 114,
    "profile_views": 1,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -78,14 +78,14 @@
    "format": "reel",
    "likes": 0,
    "comments": 0,
-   "reach": 128,
-   "views": 136,
+   "reach": 129,
+   "views": 137,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5065,
-   "ig_reels_video_view_total_time": 648429,
-   "reels_skip_rate": 60.2,
+   "ig_reels_avg_watch_time": 5073,
+   "ig_reels_video_view_total_time": 654445,
+   "reels_skip_rate": 59.7,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
