@@ -1,0 +1,364 @@
+{
+ "fetchedAt": "2026-12-03T12:47:15.159Z",
+ "source": "ESPN",
+ "kind": "live",
+ "league": "pga",
+ "id": "401850982",
+ "name": "Hero World Challenge",
+ "start": "2026-12-03T05:00Z",
+ "end": "2026-12-06T05:00Z",
+ "state": "pre",
+ "detail": "December 3 - 6",
+ "purse": 5000000,
+ "course": {
+  "name": "Albany GC",
+  "par": 72,
+  "yards": 7449
+ },
+ "players": [
+  {
+   "id": "7081",
+   "name": "Si Woo Kim",
+   "country": "South Korea",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4419142",
+   "name": "Akshay Bhatia",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4921329",
+   "name": "Michael Brennan",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "5076021",
+   "name": "Ryan Gerard",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "8961",
+   "name": "Sepp Straka",
+   "country": "Austria",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "11378",
+   "name": "Robert MacIntyre",
+   "country": "Scotland",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "10166",
+   "name": "J.J. Spaun",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "5054388",
+   "name": "Jacob Bridgeman",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "9938",
+   "name": "Sam Burns",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4690755",
+   "name": "Chris Gotterup",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "3702",
+   "name": "Rickie Fowler",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4513",
+   "name": "Keegan Bradley",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "462",
+   "name": "Tiger Woods",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4848",
+   "name": "Justin Thomas",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "9478",
+   "name": "Scottie Scheffler",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4602673",
+   "name": "Tom Kim",
+   "country": "South Korea",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "9037",
+   "name": "Matt Fitzpatrick",
+   "country": "England",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "10140",
+   "name": "Xander Schauffele",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "5860",
+   "name": "Hideki Matsuyama",
+   "country": "Japan",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4425906",
+   "name": "Cameron Young",
+   "country": "USA",
+   "amateur": false,
+   "pos": "-",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 0,
+   "toParText": "-",
+   "total": 0,
+   "rounds": [
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  }
+ ],
+ "next": {
+  "name": "PGA TOUR Q-School presented by Korn Ferry",
+  "start": "2026-12-10T08:00Z"
+ }
+}
