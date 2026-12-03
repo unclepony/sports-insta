@@ -70,6 +70,14 @@ jobs:
       - id: pages
         uses: actions/deploy-pages@v4
         continue-on-error: true
+      # 12/01~12/03 3번: 올린 묶음을 deploy-pages 가 바로 못 찾아(Fetching artifact metadata failed) 게시가 빠짐 → 30초 뒤 한 번 더
+      - name: 배포 다시 (첫 배포 실패 때만)
+        if: steps.pages.outcome == 'failure'
+        run: sleep 30
+      - id: pages_retry
+        if: steps.pages.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
 
       - name: 인스타 토큰 준비 (연장된 토큰이 있으면 그것을)
         env:
