@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T15:31:05.135Z",
+ "fetchedAt": "2026-12-03T22:12:42.149Z",
  "source": "ESPN",
  "kind": "live",
  "league": "pga",
@@ -7,8 +7,8 @@
  "name": "Hero World Challenge",
  "start": "2026-12-03T05:00Z",
  "end": "2026-12-06T05:00Z",
- "state": "pre",
- "detail": "December 3 - 6",
+ "state": "post",
+ "detail": "Round 1 - Play Complete",
  "purse": 5000000,
  "course": {
   "name": "Albany GC",
@@ -17,289 +17,18 @@
  },
  "players": [
   {
-   "id": "7081",
-   "name": "Si Woo Kim",
-   "country": "South Korea",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "4419142",
-   "name": "Akshay Bhatia",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "4921329",
-   "name": "Michael Brennan",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "5076021",
-   "name": "Ryan Gerard",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "8961",
-   "name": "Sepp Straka",
-   "country": "Austria",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "11378",
-   "name": "Robert MacIntyre",
-   "country": "Scotland",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "10166",
-   "name": "J.J. Spaun",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "5054388",
-   "name": "Jacob Bridgeman",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "9938",
-   "name": "Sam Burns",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "4690755",
-   "name": "Chris Gotterup",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "3702",
-   "name": "Rickie Fowler",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "4513",
-   "name": "Keegan Bradley",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "462",
-   "name": "Tiger Woods",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "4848",
-   "name": "Justin Thomas",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "9478",
-   "name": "Scottie Scheffler",
-   "country": "USA",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
-   "id": "4602673",
-   "name": "Tom Kim",
-   "country": "South Korea",
-   "amateur": false,
-   "pos": "-",
-   "tie": false,
-   "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
-   "rounds": [
-    null
-   ],
-   "earnings": 0,
-   "thru": 0
-  },
-  {
    "id": "9037",
    "name": "Matt Fitzpatrick",
    "country": "England",
    "amateur": false,
-   "pos": "-",
+   "pos": "1",
    "tie": false,
    "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
+   "toPar": -7,
+   "toParText": "-7",
+   "total": 65,
    "rounds": [
+    65,
     null
    ],
    "earnings": 0,
@@ -310,13 +39,86 @@
    "name": "Xander Schauffele",
    "country": "USA",
    "amateur": false,
-   "pos": "-",
+   "pos": "2",
    "tie": false,
    "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
+   "toPar": -6,
+   "toParText": "-6",
+   "total": 66,
    "rounds": [
+    66,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "9938",
+   "name": "Sam Burns",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T3",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -5,
+   "toParText": "-5",
+   "total": 67,
+   "rounds": [
+    67,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "9478",
+   "name": "Scottie Scheffler",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T3",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -5,
+   "toParText": "-5",
+   "total": 67,
+   "rounds": [
+    67,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4921329",
+   "name": "Michael Brennan",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T5",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -4,
+   "toParText": "-4",
+   "total": 68,
+   "rounds": [
+    68,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "3702",
+   "name": "Rickie Fowler",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T5",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -4,
+   "toParText": "-4",
+   "total": 68,
+   "rounds": [
+    68,
     null
    ],
    "earnings": 0,
@@ -327,13 +129,50 @@
    "name": "Hideki Matsuyama",
    "country": "Japan",
    "amateur": false,
-   "pos": "-",
+   "pos": "7",
    "tie": false,
    "status": "STATUS_SCHEDULED",
-   "toPar": 0,
-   "toParText": "-",
-   "total": 0,
+   "toPar": -3,
+   "toParText": "-3",
+   "total": 69,
    "rounds": [
+    69,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "7081",
+   "name": "Si Woo Kim",
+   "country": "South Korea",
+   "amateur": false,
+   "pos": "T8",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 70,
+   "rounds": [
+    70,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "10166",
+   "name": "J.J. Spaun",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T8",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 70,
+   "rounds": [
+    70,
     null
    ],
    "earnings": 0,
@@ -344,13 +183,194 @@
    "name": "Cameron Young",
    "country": "USA",
    "amateur": false,
-   "pos": "-",
+   "pos": "T8",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 70,
+   "rounds": [
+    70,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "5076021",
+   "name": "Ryan Gerard",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T11",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -1,
+   "toParText": "-1",
+   "total": 71,
+   "rounds": [
+    71,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "8961",
+   "name": "Sepp Straka",
+   "country": "Austria",
+   "amateur": false,
+   "pos": "T11",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -1,
+   "toParText": "-1",
+   "total": 71,
+   "rounds": [
+    71,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "11378",
+   "name": "Robert MacIntyre",
+   "country": "Scotland",
+   "amateur": false,
+   "pos": "T11",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -1,
+   "toParText": "-1",
+   "total": 71,
+   "rounds": [
+    71,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4513",
+   "name": "Keegan Bradley",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T11",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -1,
+   "toParText": "-1",
+   "total": 71,
+   "rounds": [
+    71,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4602673",
+   "name": "Tom Kim",
+   "country": "South Korea",
+   "amateur": false,
+   "pos": "15",
    "tie": false,
    "status": "STATUS_SCHEDULED",
    "toPar": 0,
-   "toParText": "-",
-   "total": 0,
+   "toParText": "E",
+   "total": 72,
    "rounds": [
+    72,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4690755",
+   "name": "Chris Gotterup",
+   "country": "USA",
+   "amateur": false,
+   "pos": "16",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 1,
+   "toParText": "+1",
+   "total": 73,
+   "rounds": [
+    73,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4419142",
+   "name": "Akshay Bhatia",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T17",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 2,
+   "toParText": "+2",
+   "total": 74,
+   "rounds": [
+    74,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "5054388",
+   "name": "Jacob Bridgeman",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T17",
+   "tie": true,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 2,
+   "toParText": "+2",
+   "total": 74,
+   "rounds": [
+    74,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "4848",
+   "name": "Justin Thomas",
+   "country": "USA",
+   "amateur": false,
+   "pos": "19",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 3,
+   "toParText": "+3",
+   "total": 75,
+   "rounds": [
+    75,
+    null
+   ],
+   "earnings": 0,
+   "thru": 0
+  },
+  {
+   "id": "462",
+   "name": "Tiger Woods",
+   "country": "USA",
+   "amateur": false,
+   "pos": "20",
+   "tie": false,
+   "status": "STATUS_SCHEDULED",
+   "toPar": 5,
+   "toParText": "+5",
+   "total": 77,
+   "rounds": [
+    77,
     null
    ],
    "earnings": 0,
