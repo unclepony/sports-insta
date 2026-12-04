@@ -1,11 +1,11 @@
 {
  "date": "2026-12-04",
- "capturedAt": "2026-12-03T22:16:20.530Z",
+ "capturedAt": "2026-12-04T04:46:31.332Z",
  "account": {
   "followers": 4,
-  "mediaCount": 171,
+  "mediaCount": 172,
   "username": "choicegolfgear",
-  "reach": 440,
+  "reach": 538,
   "profile_views": 2,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-03",
-   "reach": 166,
+   "reach": 263,
    "profile_views": 1,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18114413627522629",
-   "at": "2026-12-03T22:14:48+0000",
+   "id": "18140542855886041",
+   "at": "2026-12-04T04:45:38+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DggLYI6zrXy/",
-   "post": "compare-wedge-2026-12-04",
-   "kind": "compare",
-   "category": "wedge",
+   "permalink": "https://www.instagram.com/reel/Dgg4HmVo8YP/",
+   "post": "tips-putter",
+   "kind": "tips",
+   "category": "putter",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18114413627522629",
+   "at": "2026-12-03T22:14:48+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DggLYI6zrXy/",
+   "post": "compare-wedge-2026-12-04",
+   "kind": "compare",
+   "category": "wedge",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 103,
+   "views": 109,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5146,
+   "ig_reels_video_view_total_time": 524899,
+   "reels_skip_rate": 61.8,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -663,26 +686,6 @@
    "ig_reels_avg_watch_time": 2951,
    "ig_reels_video_view_total_time": 315780,
    "reels_skip_rate": 67.3
-  },
-  {
-   "id": "18167871535432423",
-   "at": "2026-11-23T22:11:20+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgGbBuQHLpu/",
-   "post": "tour-pga-401850981",
-   "kind": "tour",
-   "category": null,
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 78,
-   "views": 84,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1753,
-   "ig_reels_video_view_total_time": 138489,
-   "reels_skip_rate": 86.1
   }
  ]
 }
