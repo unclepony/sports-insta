@@ -17,7 +17,7 @@
   "compare-wedge": "2026-12-04",
   "tips-putter": "2026-12-04",
   "pick-fairway-wood-recommend-intermediate": "2026-11-22",
-  "compare-wood": "2026-11-13",
+  "compare-wood": "2026-12-05",
   "tips-utility": "2026-11-13",
   "pick-driver-recommend-2026-pro": "2026-11-21",
   "compare-ball": "2026-11-13",
@@ -1652,7 +1652,16 @@
    "format": "reel",
    "mediaId": "18137439397682831",
    "permalink": "https://www.instagram.com/reel/DghnVrhhzRl/"
+  },
+  {
+   "date": "2026-12-05",
+   "id": "compare-wood-2026-12-05",
+   "kind": "compare",
+   "category": "wood",
+   "format": "reel",
+   "mediaId": "18037635320882761",
+   "permalink": "https://www.instagram.com/reel/DgicVTkTrz9/"
   }
  ],
- "lastGearKind": "pick"
+ "lastGearKind": "compare"
 }
