@@ -310,21 +310,24 @@ function dailyWeek() {
   const add = (d, n) => new Date(new Date(`${d}T00:00:00Z`).getTime() + n * 864e5).toISOString().slice(0, 10);
   const rows = [];
   let reach = 0, pv = 0, taps = 0, n = 0;
+  // 올린 편: state.history 의 date(한국 날짜) 기준 — 예약 지연·게시 실패로 하루 한도(DAILY_MAX)를 못 채운 날을 바로 보려고(2026-12-05, in-1205-1).
+  const hist = loadState().history || [];
+  const posted = (d) => hist.filter((h) => h.date === d).length;
   for (let i = 7; i >= 1; i--) {
     const day = add(date, -i);
     const f = new URL(`data/insights/${add(day, 1)}.json`, ROOT);
     const y = existsSync(f) ? readJson(f) : null;
     const v = y?.account?.yesterday;
-    if (!v || v.day !== day) { rows.push(`| ${day} | - | - | - | 기록 없음 |`); continue; }
+    if (!v || v.day !== day) { rows.push(`| ${day} | - | - | - | ${posted(day)} | 기록 없음 |`); continue; }
     const t = linkTaps(v) ?? 0;
     const m = yesterdayNote(y).match(/수집 (\S+ \S+) KST(?:, 하루 끝난 뒤 (\d+)시간)?/);
     const note = m ? `${m[1]}${m[2] ? ` (${m[2]}시간 뒤${+m[2] < 12 ? ', 잠정' : ''})` : ''}` : '';
-    rows.push(`| ${day} | ${v.reach ?? '-'} | ${v.profile_views ?? '-'} | ${t} | ${note || '-'} |`);
+    rows.push(`| ${day} | ${v.reach ?? '-'} | ${v.profile_views ?? '-'} | ${t} | ${posted(day)} | ${note || '-'} |`);
     if (typeof v.reach === 'number') { reach += v.reach; pv += v.profile_views || 0; taps += t; n++; }
   }
   if (!n) return '';
   const ratio = reach ? ((pv / reach) * 100).toFixed(2) : '-';
-  return `\n## 최근 7일 하루 값 (그날 마지막 수집 기준)\n| 날짜 | 도달 | 프로필 방문 | 링크 클릭 | 수집 |\n|---|---|---|---|---|\n${rows.join('\n')}\n- ${n}일 합: 도달 ${reach} · 프로필 방문 ${pv} (${ratio}%) · 링크 클릭 ${taps}\n- 날짜 주의: 인스타 집계일은 사이트 통계('캠페인: ig') 날짜보다 하루 앞서 찍힌다(링크 클릭 11/12↔사이트 11/13, 11/16↔11/17 — 2건 모두). 한국 하루로 물어도 인스타가 미국 서부 시간 하루로 묶는 것으로 추정. 사이트와 맞춰 볼 때는 하루 밀어서 본다.\n`;
+  return `\n## 최근 7일 하루 값 (그날 마지막 수집 기준)\n| 날짜 | 도달 | 프로필 방문 | 링크 클릭 | 올린 편(한국 날짜, 한도 ${DAILY_MAX}) | 수집 |\n|---|---|---|---|---|---|\n${rows.join('\n')}\n- ${n}일 합: 도달 ${reach} · 프로필 방문 ${pv} (${ratio}%) · 링크 클릭 ${taps}\n- 날짜 주의: 인스타 집계일은 사이트 통계('캠페인: ig') 날짜보다 하루 앞서 찍힌다(링크 클릭 11/12↔사이트 11/13, 11/16↔11/17 — 2건 모두). 한국 하루로 물어도 인스타가 미국 서부 시간 하루로 묶는 것으로 추정. 사이트와 맞춰 볼 때는 하루 밀어서 본다.\n`;
 }
 
 // 30일 깔때기: 인스타 링크 클릭(인스타 집계일) → 사이트 인스타 방문(다음 KST 날짜) → 쿠팡 이동 — 2026-11-21 in-1121-1.
