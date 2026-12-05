@@ -72,7 +72,7 @@
   "pick-rangefinder-recommend-intermediate": "2026-12-04",
   "pick-womens-driver-recommend-intermediate": "2026-11-05",
   "pick-golf-ball-compare-pro": "2026-12-03",
-  "pick-rangefinder-recommend-advanced": "2026-11-06",
+  "pick-rangefinder-recommend-advanced": "2026-12-05",
   "pick-womens-driver-recommend-advanced": "2026-11-06",
   "pick-putter-recommend-beginner": "2026-11-06",
   "pick-rangefinder-recommend-pro": "2026-11-07",
@@ -1670,7 +1670,16 @@
    "format": "reel",
    "mediaId": "18113715551252016",
    "permalink": "https://www.instagram.com/reel/Dgip5YUBl61/"
+  },
+  {
+   "date": "2026-12-05",
+   "id": "pick-rangefinder-recommend-advanced",
+   "kind": "pick",
+   "category": "rangefinder",
+   "format": "reel",
+   "mediaId": "18350347594277188",
+   "permalink": "https://www.instagram.com/reel/Dgjb-6Kpt-b/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }
