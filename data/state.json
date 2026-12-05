@@ -21,7 +21,7 @@
   "tips-utility": "2026-11-13",
   "pick-driver-recommend-2026-pro": "2026-11-21",
   "compare-ball": "2026-12-05",
-  "tips-wood": "2026-11-14",
+  "tips-wood": "2026-12-06",
   "pick-utility-recommend-beginner": "2026-11-21",
   "compare-shoes": "2026-11-14",
   "tips-ball": "2026-11-14",
@@ -1688,7 +1688,16 @@
    "format": "reel",
    "mediaId": "18115485722225094",
    "permalink": "https://www.instagram.com/reel/DgkSTE6TKPV/"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "tips-wood",
+   "kind": "tips",
+   "category": "wood",
+   "format": "reel",
+   "mediaId": "18608096395069070",
+   "permalink": "https://www.instagram.com/reel/Dgk94Dfg7DX/"
   }
  ],
- "lastGearKind": "compare"
+ "lastGearKind": "tips"
 }
