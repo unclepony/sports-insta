@@ -67,7 +67,7 @@
   "pick-wedge-recommend-pro": "2026-11-30",
   "pick-golf-ball-compare-intermediate": "2026-11-30",
   "pick-rangefinder-recommend-beginner": "2026-11-30",
-  "pick-womens-driver-recommend-beginner": "2026-11-04",
+  "pick-womens-driver-recommend-beginner": "2026-12-07",
   "pick-golf-ball-compare-advanced": "2026-12-01",
   "pick-rangefinder-recommend-intermediate": "2026-12-04",
   "pick-womens-driver-recommend-intermediate": "2026-11-05",
@@ -1724,7 +1724,16 @@
    "format": "reel",
    "mediaId": "17893453167687850",
    "permalink": "https://www.instagram.com/reel/Dgm20V9y18i/"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "pick-womens-driver-recommend-beginner",
+   "kind": "pick",
+   "category": "driver",
+   "format": "reel",
+   "mediaId": "18192482737411608",
+   "permalink": "https://www.instagram.com/reel/Dgnia3ohisq/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }
