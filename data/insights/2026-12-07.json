@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "capturedAt": "2026-12-06T18:52:08.390Z",
+ "capturedAt": "2026-12-06T21:06:18.059Z",
  "account": {
   "followers": 5,
-  "mediaCount": 182,
+  "mediaCount": 183,
   "username": "choicegolfgear",
-  "reach": 584,
+  "reach": 687,
   "profile_views": 1,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-06",
-   "reach": 117,
+   "reach": 219,
    "profile_views": 0,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18192482737411608",
-   "at": "2026-12-06T18:51:02+0000",
+   "id": "18363034966223753",
+   "at": "2026-12-06T21:04:46+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dgnia3ohisq/",
-   "post": "pick-womens-driver-recommend-beginner",
-   "kind": "pick",
-   "category": "driver",
+   "permalink": "https://www.instagram.com/reel/Dgnxv2OOJ-2/",
+   "post": "compare-shoes-2026-12-07",
+   "kind": "compare",
+   "category": "shoes",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18192482737411608",
+   "at": "2026-12-06T18:51:02+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dgnia3ohisq/",
+   "post": "pick-womens-driver-recommend-beginner",
+   "kind": "pick",
+   "category": "driver",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 103,
+   "views": 108,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4265,
+   "ig_reels_video_view_total_time": 439340,
+   "reels_skip_rate": 66,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -663,26 +686,6 @@
    "ig_reels_avg_watch_time": 3716,
    "ig_reels_video_view_total_time": 446028,
    "reels_skip_rate": 73.3
-  },
-  {
-   "id": "17955542577317055",
-   "at": "2026-11-27T21:48:39+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgQrnYctxOP/",
-   "post": "pick-womens-fairway-wood-recommend-advanced",
-   "kind": "pick",
-   "category": "wood",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 115,
-   "views": 133,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6218,
-   "ig_reels_video_view_total_time": 708960,
-   "reels_skip_rate": 56.1
   }
  ]
 }

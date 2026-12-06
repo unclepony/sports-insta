@@ -23,7 +23,7 @@
   "compare-ball": "2026-12-05",
   "tips-wood": "2026-12-06",
   "pick-utility-recommend-beginner": "2026-11-21",
-  "compare-shoes": "2026-11-14",
+  "compare-shoes": "2026-12-07",
   "tips-ball": "2026-12-06",
   "pick-fairway-wood-recommend-advanced": "2026-11-23",
   "compare-utility": "2026-12-06",
@@ -1733,7 +1733,16 @@
    "format": "reel",
    "mediaId": "18192482737411608",
    "permalink": "https://www.instagram.com/reel/Dgnia3ohisq/"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "compare-shoes-2026-12-07",
+   "kind": "compare",
+   "category": "shoes",
+   "format": "reel",
+   "mediaId": "18363034966223753",
+   "permalink": "https://www.instagram.com/reel/Dgnxv2OOJ-2/"
   }
  ],
- "lastGearKind": "pick"
+ "lastGearKind": "compare"
 }
