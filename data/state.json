@@ -24,7 +24,7 @@
   "tips-wood": "2026-12-06",
   "pick-utility-recommend-beginner": "2026-11-21",
   "compare-shoes": "2026-11-14",
-  "tips-ball": "2026-11-14",
+  "tips-ball": "2026-12-06",
   "pick-fairway-wood-recommend-advanced": "2026-11-23",
   "compare-utility": "2026-12-06",
   "tour-lpga-401835173": "2026-10-25",
@@ -1715,7 +1715,16 @@
    "format": "reel",
    "mediaId": "18159361387523760",
    "permalink": "https://www.instagram.com/reel/Dgl9hZghaUp/"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "tips-ball",
+   "kind": "tips",
+   "category": "ball",
+   "format": "reel",
+   "mediaId": "17893453167687850",
+   "permalink": "https://www.instagram.com/reel/Dgm20V9y18i/"
   }
  ],
- "lastGearKind": "compare"
+ "lastGearKind": "tips"
 }
