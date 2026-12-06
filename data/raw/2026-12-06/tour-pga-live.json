@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T21:04:38.332Z",
+ "fetchedAt": "2026-12-06T04:08:02.708Z",
  "source": "ESPN",
  "kind": "live",
  "league": "pga",
@@ -7,8 +7,8 @@
  "name": "Hero World Challenge",
  "start": "2026-12-03T05:00Z",
  "end": "2026-12-06T05:00Z",
- "state": "in",
- "detail": "Round 3 - In Progress",
+ "state": "post",
+ "detail": "Round 3 - Play Complete",
  "purse": 5000000,
  "course": {
   "name": "Albany GC",
@@ -23,18 +23,18 @@
    "amateur": false,
    "pos": "T1",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -14,
-   "toParText": "-6",
-   "total": 138,
+   "toParText": "-14",
+   "total": 202,
    "rounds": [
     67,
     71,
-    60,
+    64,
     null
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 0
   },
   {
    "id": "9478",
@@ -43,18 +43,18 @@
    "amateur": false,
    "pos": "T1",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -14,
-   "toParText": "-10",
-   "total": 134,
+   "toParText": "-14",
+   "total": 202,
    "rounds": [
     67,
     67,
-    52,
+    68,
     null
    ],
    "earnings": 0,
-   "thru": 14
+   "thru": 0
   },
   {
    "id": "4425906",
@@ -63,7 +63,7 @@
    "amateur": false,
    "pos": "T3",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -13,
    "toParText": "-13",
    "total": 203,
@@ -74,7 +74,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "9037",
@@ -83,18 +83,18 @@
    "amateur": false,
    "pos": "T3",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -13,
-   "toParText": "-7",
-   "total": 137,
+   "toParText": "-13",
+   "total": 203,
    "rounds": [
     65,
     72,
-    55,
+    66,
     null
    ],
    "earnings": 0,
-   "thru": 15
+   "thru": 0
   },
   {
    "id": "10140",
@@ -103,18 +103,18 @@
    "amateur": false,
    "pos": "T3",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -13,
-   "toParText": "-9",
-   "total": 135,
+   "toParText": "-13",
+   "total": 203,
    "rounds": [
     66,
     69,
-    52,
+    68,
     null
    ],
    "earnings": 0,
-   "thru": 14
+   "thru": 0
   },
   {
    "id": "7081",
@@ -123,18 +123,18 @@
    "amateur": false,
    "pos": "T6",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -12,
-   "toParText": "-6",
-   "total": 138,
+   "toParText": "-12",
+   "total": 204,
    "rounds": [
     70,
     68,
-    59,
+    66,
     null
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 0
   },
   {
    "id": "10166",
@@ -143,18 +143,18 @@
    "amateur": false,
    "pos": "T6",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -12,
-   "toParText": "-8",
-   "total": 136,
+   "toParText": "-12",
+   "total": 204,
    "rounds": [
     70,
     66,
-    57,
+    68,
     null
    ],
    "earnings": 0,
-   "thru": 15
+   "thru": 0
   },
   {
    "id": "5054388",
@@ -163,18 +163,18 @@
    "amateur": false,
    "pos": "8",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -10,
-   "toParText": "-5",
-   "total": 139,
+   "status": "STATUS_SCHEDULED",
+   "toPar": -8,
+   "toParText": "-8",
+   "total": 208,
    "rounds": [
     74,
     65,
-    63,
+    69,
     null
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 0
   },
   {
    "id": "5076021",
@@ -183,7 +183,7 @@
    "amateur": false,
    "pos": "9",
    "tie": false,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -7,
    "toParText": "-7",
    "total": 209,
@@ -194,7 +194,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "4513",
@@ -203,7 +203,7 @@
    "amateur": false,
    "pos": "T10",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -6,
    "toParText": "-6",
    "total": 210,
@@ -214,7 +214,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "4921329",
@@ -223,7 +223,7 @@
    "amateur": false,
    "pos": "T10",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -6,
    "toParText": "-6",
    "total": 210,
@@ -234,7 +234,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "5860",
@@ -243,18 +243,18 @@
    "amateur": false,
    "pos": "12",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_SCHEDULED",
    "toPar": -5,
-   "toParText": "-6",
-   "total": 138,
+   "toParText": "-5",
+   "total": 211,
    "rounds": [
     69,
     69,
-    66,
+    73,
     null
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 0
   },
   {
    "id": "4602673",
@@ -263,7 +263,7 @@
    "amateur": false,
    "pos": "T13",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -4,
    "toParText": "-4",
    "total": 212,
@@ -274,7 +274,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "3702",
@@ -283,7 +283,7 @@
    "amateur": false,
    "pos": "T13",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -4,
    "toParText": "-4",
    "total": 212,
@@ -294,7 +294,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "8961",
@@ -303,7 +303,7 @@
    "amateur": false,
    "pos": "T13",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": -4,
    "toParText": "-4",
    "total": 212,
@@ -314,7 +314,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "4419142",
@@ -323,7 +323,7 @@
    "amateur": false,
    "pos": "T16",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": 0,
    "toParText": "E",
    "total": 216,
@@ -334,7 +334,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "4690755",
@@ -343,7 +343,7 @@
    "amateur": false,
    "pos": "T16",
    "tie": true,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": 0,
    "toParText": "E",
    "total": 216,
@@ -354,7 +354,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "11378",
@@ -363,7 +363,7 @@
    "amateur": false,
    "pos": "18",
    "tie": false,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": 3,
    "toParText": "+3",
    "total": 219,
@@ -374,7 +374,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "462",
@@ -383,7 +383,7 @@
    "amateur": false,
    "pos": "19",
    "tie": false,
-   "status": "STATUS_FINISH",
+   "status": "STATUS_SCHEDULED",
    "toPar": 9,
    "toParText": "+9",
    "total": 225,
@@ -394,7 +394,7 @@
     null
    ],
    "earnings": 0,
-   "thru": 18
+   "thru": 0
   },
   {
    "id": "4848",
