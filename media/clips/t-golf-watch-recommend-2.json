@@ -1,0 +1,35 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 13.6
+    },
+    {
+      "key": "outro",
+      "dur": 7.1
+    }
+  ],
+  "episode": "t-golf-watch-recommend-2",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "golf-watch-recommend",
+  "madeAt": "2026-12-07",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "골프 시계 교체 시기, 배터리가 라운드를 못 버틸 때 | 골프 시계 고르기 #shorts",
+  "description": "▶ 골프 시계 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/golf-watch-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-watch-recommend-2\n\nQ. 골프 시계는 언제 바꿔야 하나요?\nA. 배터리가 한 라운드를 버티지 못하거나, 코스 정보 업데이트가 더 이상 지원되지 않을 때가 바꿀 때입니다. 그 전까지는 새 모델이 나와도 거리 안내 기능 자체는 크게 다르지 않습니다.\n\n초이스골프 가이드 \"골프 GPS 시계 추천: 14종 비교 (가민·보이스캐디·삼성·골프버디)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 골프 시계 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/golf-watch-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-watch-recommend-2\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #골프시계추천 #골프팁",
+  "tags": [
+    "골프 시계 추천",
+    "골프 시계 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/golf-watch-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-watch-recommend-2",
+  "linkLabel": "실력별 전체 비교"
+}
