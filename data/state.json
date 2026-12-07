@@ -102,7 +102,8 @@
   "pick-golf-shoes-recommend-beginner": "2026-11-18",
   "tour-lpga-401835177": "2026-11-23",
   "tour-pga-401850981": "2026-11-24",
-  "clip-t-driver-recommend-2026-2": "2026-12-02"
+  "clip-t-driver-recommend-2026-2": "2026-12-02",
+  "tour-pga-401850982": "2026-12-07"
  },
  "history": [
   {
@@ -1742,6 +1743,15 @@
    "format": "reel",
    "mediaId": "18363034966223753",
    "permalink": "https://www.instagram.com/reel/Dgnxv2OOJ-2/"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "tour-pga-401850982",
+   "kind": "tour",
+   "category": null,
+   "format": "reel",
+   "mediaId": "17879471253594763",
+   "permalink": "https://www.instagram.com/reel/DgokPLPuPlo/"
   }
  ],
  "lastGearKind": "compare"

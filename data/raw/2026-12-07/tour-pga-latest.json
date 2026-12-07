@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T21:02:46.203Z",
+ "fetchedAt": "2026-12-07T04:24:51.377Z",
  "source": "ESPN",
  "kind": "latest",
  "league": "pga",
@@ -7,8 +7,8 @@
  "name": "Hero World Challenge",
  "start": "2026-12-03T05:00Z",
  "end": "2026-12-06T05:00Z",
- "state": "in",
- "detail": "Round 4 - In Progress",
+ "state": "post",
+ "detail": "Final",
  "purse": 5000000,
  "course": {
   "name": "Albany GC",
@@ -23,18 +23,18 @@
    "amateur": false,
    "pos": "1",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -22,
-   "toParText": "-14",
-   "total": 202,
+   "toParText": "-22",
+   "total": 266,
    "rounds": [
     67,
     67,
     68,
-    53
+    64
    ],
    "earnings": 0,
-   "thru": 15
+   "thru": 18
   },
   {
    "id": "4425906",
@@ -43,18 +43,18 @@
    "amateur": false,
    "pos": "2",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -20,
-   "toParText": "-13",
-   "total": 203,
+   "toParText": "-20",
+   "total": 268,
    "rounds": [
     70,
     69,
     64,
-    61
+    65
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "7081",
@@ -77,31 +77,51 @@
    "thru": 18
   },
   {
+   "id": "10140",
+   "name": "Xander Schauffele",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T3",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -14,
+   "toParText": "-14",
+   "total": 274,
+   "rounds": [
+    66,
+    69,
+    68,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "9938",
    "name": "Sam Burns",
    "country": "USA",
    "amateur": false,
    "pos": "T3",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -14,
    "toParText": "-14",
-   "total": 202,
+   "total": 274,
    "rounds": [
     67,
     71,
     64,
-    61
+    72
    ],
    "earnings": 0,
-   "thru": 15
+   "thru": 18
   },
   {
    "id": "10166",
    "name": "J.J. Spaun",
    "country": "USA",
    "amateur": false,
-   "pos": "T5",
+   "pos": "T6",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -13,
@@ -121,40 +141,20 @@
    "name": "Matt Fitzpatrick",
    "country": "England",
    "amateur": false,
-   "pos": "T5",
+   "pos": "T6",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -13,
    "toParText": "-13",
-   "total": 203,
+   "total": 275,
    "rounds": [
     65,
     72,
     66,
-    68
+    72
    ],
    "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "10140",
-   "name": "Xander Schauffele",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T5",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -13,
-   "toParText": "-13",
-   "total": 203,
-   "rounds": [
-    66,
-    69,
-    68,
-    68
-   ],
-   "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "5054388",
