@@ -1,0 +1,35 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 12.8
+    },
+    {
+      "key": "outro",
+      "dur": 6.6
+    }
+  ],
+  "episode": "t-golf-bag-recommend-1",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "golf-bag-recommend",
+  "madeAt": "2026-12-08",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "골프 14개 룰, 골프백 클럽은 최대 14개까지 | 골프백 고르기 #shorts",
+  "description": "▶ 골프백 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/golf-bag-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-bag-recommend-1\n\nQ. 골프백에 클럽은 몇 개까지 넣나요?\nA. 규칙상 라운드에 가지고 나갈 수 있는 클럽은 최대 14개입니다. 골프백 칸 수와 상관없이 14개만 넘지 않으면 됩니다. 초보라면 그보다 적게 들고 시작해도 괜찮습니다.\n\n초이스골프 가이드 \"골프백 추천: 스탠드백·캐디백 55종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 골프백 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/golf-bag-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-bag-recommend-1\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #골프백추천 #골프팁",
+  "tags": [
+    "골프백 추천",
+    "골프백 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/golf-bag-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-bag-recommend-1",
+  "linkLabel": "실력별 전체 비교"
+}
