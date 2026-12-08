@@ -30,7 +30,7 @@
   "tour-lpga-401835173": "2026-10-25",
   "tips-shoes": "2026-11-15",
   "pick-fairway-wood-recommend-pro": "2026-11-25",
-  "compare-rangefinder": "2026-11-16",
+  "compare-rangefinder": "2026-12-08",
   "tour-pga-401850917": "2026-10-26",
   "tips-rangefinder": "2026-11-17",
   "pick-utility-recommend-intermediate": "2026-11-22",
@@ -1770,7 +1770,16 @@
    "format": "reel",
    "mediaId": "18126092152942747",
    "permalink": "https://www.instagram.com/reel/DgqqZEXui-H/"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "compare-rangefinder-2026-12-08",
+   "kind": "compare",
+   "category": "rangefinder",
+   "format": "reel",
+   "mediaId": "18110459321369158",
+   "permalink": "https://www.instagram.com/reel/Dgq9lQ7hPQD/"
   }
  ],
- "lastGearKind": "pick"
+ "lastGearKind": "compare"
 }
