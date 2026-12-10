@@ -35,7 +35,7 @@
   "tips-rangefinder": "2026-12-09",
   "pick-utility-recommend-intermediate": "2026-11-22",
   "compare-bag": "2026-12-09",
-  "tips-glove": "2026-11-17",
+  "tips-glove": "2026-12-11",
   "pick-utility-recommend-advanced": "2026-11-23",
   "compare-glove": "2026-12-10",
   "tips-bag": "2026-12-10",
@@ -1860,7 +1860,16 @@
    "format": "reel",
    "mediaId": "18294388816288368",
    "permalink": "https://www.instagram.com/reel/DgxCvJOFPYG/"
+  },
+  {
+   "date": "2026-12-11",
+   "id": "tips-glove",
+   "kind": "tips",
+   "category": "glove",
+   "format": "reel",
+   "mediaId": "18013227525006349",
+   "permalink": "https://www.instagram.com/reel/Dgx1p09pzE8/"
   }
  ],
- "lastGearKind": "compare"
+ "lastGearKind": "tips"
 }
