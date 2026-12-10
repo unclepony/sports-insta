@@ -10,7 +10,7 @@
   "compare-iron": "2026-12-01",
   "clip-t-iron-recommend-0": "2026-10-20",
   "tips-iron": "2026-12-03",
-  "pick-driver-recommend-2026-intermediate": "2026-11-19",
+  "pick-driver-recommend-2026-intermediate": "2026-12-10",
   "compare-putter": "2026-12-03",
   "tips-wedge": "2026-12-05",
   "pick-driver-recommend-2026-advanced": "2026-11-20",
@@ -1842,7 +1842,16 @@
    "format": "reel",
    "mediaId": "18114564737204804",
    "permalink": "https://www.instagram.com/reel/Dgv7YU4O7A3/"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "pick-driver-recommend-2026-intermediate",
+   "kind": "pick",
+   "category": "driver",
+   "format": "reel",
+   "mediaId": "18086529338710971",
+   "permalink": "https://www.instagram.com/reel/DgwPF4rhZHV/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }

@@ -1,11 +1,11 @@
 {
  "date": "2026-12-10",
- "capturedAt": "2026-12-10T01:03:42.823Z",
+ "capturedAt": "2026-12-10T03:56:36.127Z",
  "account": {
   "followers": 5,
-  "mediaCount": 194,
+  "mediaCount": 195,
   "username": "choicegolfgear",
-  "reach": 569,
+  "reach": 672,
   "profile_views": 0,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-09",
-   "reach": 234,
+   "reach": 330,
    "profile_views": 0,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18114564737204804",
-   "at": "2026-12-10T01:02:53+0000",
+   "id": "18086529338710971",
+   "at": "2026-12-10T03:55:08+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dgv7YU4O7A3/",
-   "post": "tips-bag",
-   "kind": "tips",
-   "category": "bag",
+   "permalink": "https://www.instagram.com/reel/DgwPF4rhZHV/",
+   "post": "pick-driver-recommend-2026-intermediate",
+   "kind": "pick",
+   "category": "driver",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18114564737204804",
+   "at": "2026-12-10T01:02:53+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dgv7YU4O7A3/",
+   "post": "tips-bag",
+   "kind": "tips",
+   "category": "bag",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 104,
+   "views": 114,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2827,
+   "ig_reels_video_view_total_time": 294057,
+   "reels_skip_rate": 80.8,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -678,26 +701,6 @@
    "ig_reels_avg_watch_time": 3247,
    "ig_reels_video_view_total_time": 367006,
    "reels_skip_rate": 77.9
-  },
-  {
-   "id": "17915816736480421",
-   "at": "2026-12-01T03:29:56+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgZBDdzspJc/",
-   "post": "tips-driver",
-   "kind": "tips",
-   "category": "driver",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 113,
-   "views": 121,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3969,
-   "ig_reels_video_view_total_time": 448520,
-   "reels_skip_rate": 78.8
   }
  ]
 }
