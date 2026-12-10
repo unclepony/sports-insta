@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T03:53:03.163Z",
+ "fetchedAt": "2026-12-10T11:24:02.395Z",
  "source": "ESPN",
  "kind": "latest",
  "league": "pga",
@@ -416,8 +416,5 @@
    "thru": null
   }
  ],
- "next": {
-  "name": "PGA Tour Q-School presented by Korn Ferry",
-  "start": "2026-12-10T08:00Z"
- }
+ "next": null
 }
