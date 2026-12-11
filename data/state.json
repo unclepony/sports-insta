@@ -19,7 +19,7 @@
   "pick-fairway-wood-recommend-intermediate": "2026-11-22",
   "compare-wood": "2026-12-05",
   "tips-utility": "2026-12-07",
-  "pick-driver-recommend-2026-pro": "2026-11-21",
+  "pick-driver-recommend-2026-pro": "2026-12-12",
   "compare-ball": "2026-12-05",
   "tips-wood": "2026-12-06",
   "pick-utility-recommend-beginner": "2026-11-21",
@@ -1896,7 +1896,16 @@
    "format": "reel",
    "mediaId": "18072263021787354",
    "permalink": "https://www.instagram.com/reel/Dgzs36gArkH/"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "pick-driver-recommend-2026-pro",
+   "kind": "pick",
+   "category": "driver",
+   "format": "reel",
+   "mediaId": "18102187199691039",
+   "permalink": "https://www.instagram.com/reel/Dg0ikY-hfeu/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }
