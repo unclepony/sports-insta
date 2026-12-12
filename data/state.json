@@ -6,7 +6,7 @@
   "compare-driver": "2026-11-30",
   "clip-t-driver-recommend-2026-1": "2026-10-19",
   "tips-driver": "2026-12-01",
-  "pick-fairway-wood-recommend-beginner": "2026-11-21",
+  "pick-fairway-wood-recommend-beginner": "2026-12-12",
   "compare-iron": "2026-12-01",
   "clip-t-iron-recommend-0": "2026-10-20",
   "tips-iron": "2026-12-03",
@@ -1923,7 +1923,16 @@
    "format": "reel",
    "mediaId": "18156964048548813",
    "permalink": "https://www.instagram.com/reel/Dg1pPdahEdy/"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "pick-fairway-wood-recommend-beginner",
+   "kind": "pick",
+   "category": "wood",
+   "format": "reel",
+   "mediaId": "18663441880000525",
+   "permalink": "https://www.instagram.com/reel/Dg2TFFOSbit/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }
