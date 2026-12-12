@@ -1,11 +1,11 @@
 {
  "date": "2026-12-12",
- "capturedAt": "2026-12-12T03:37:20.732Z",
+ "capturedAt": "2026-12-12T06:20:55.605Z",
  "account": {
   "followers": 5,
-  "mediaCount": 202,
+  "mediaCount": 203,
   "username": "choicegolfgear",
-  "reach": 601,
+  "reach": 679,
   "profile_views": 0,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-11",
-   "reach": 227,
+   "reach": 312,
    "profile_views": 0,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18078445946764394",
-   "at": "2026-12-12T03:36:10+0000",
+   "id": "18156964048548813",
+   "at": "2026-12-12T06:19:50+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg1WhbBhw7v/",
-   "post": "compare-practice-2026-12-12",
-   "kind": "compare",
-   "category": "practice",
+   "permalink": "https://www.instagram.com/reel/Dg1pPdahEdy/",
+   "post": "tips-launch",
+   "kind": "tips",
+   "category": "launch",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18078445946764394",
+   "at": "2026-12-12T03:36:10+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg1WhbBhw7v/",
+   "post": "compare-practice-2026-12-12",
+   "kind": "compare",
+   "category": "practice",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 93,
+   "views": 104,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2188,
+   "ig_reels_video_view_total_time": 203527,
+   "reels_skip_rate": 73.5,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -681,26 +704,6 @@
    "ig_reels_avg_watch_time": 3695,
    "ig_reels_video_view_total_time": 425012,
    "reels_skip_rate": 61.7
-  },
-  {
-   "id": "18137439397682831",
-   "at": "2026-12-04T11:38:21+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DghnVrhhzRl/",
-   "post": "pick-rangefinder-recommend-intermediate",
-   "kind": "pick",
-   "category": "rangefinder",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 103,
-   "views": 115,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2939,
-   "ig_reels_video_view_total_time": 305750,
-   "reels_skip_rate": 82.7
   }
  ]
 }
