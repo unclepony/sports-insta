@@ -1,0 +1,37 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 13.9
+    },
+    {
+      "key": "outro",
+      "dur": 6.4
+    }
+  ],
+  "episode": "t-vokey-wedge-guide-2",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "vokey-wedge-guide",
+  "madeAt": "2026-12-12",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "온라인 보키 웨지, 정품일까? | 초보 골퍼 웨지 고르기 #shorts",
+  "description": "▶ 웨지 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/vokey-wedge-guide?utm_source=youtube&utm_medium=video&utm_campaign=t-vokey-wedge-guide-2\n\nQ. 온라인에서 파는 보키 웨지, 정품인가요?\nA. 판매처마다 다릅니다. 초이스골프는 상품명에 병행·중고 등이 있거나 판매처가 불분명한 상품은 비교에서 뺐습니다. 최신 세대는 공식몰·공식 대리점 구매를 권장합니다.\n\n초이스골프 가이드 \"타이틀리스트 보키 웨지 선택법: 그라인드(F·S·M·D·K·T·L)별 비교\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 웨지 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/vokey-wedge-guide?utm_source=youtube&utm_medium=video&utm_campaign=t-vokey-wedge-guide-2\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #웨지추천 #골프팁",
+  "tags": [
+    "보키 웨지",
+    "보키 웨지 정품",
+    "웨지 추천",
+    "웨지 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/vokey-wedge-guide?utm_source=youtube&utm_medium=video&utm_campaign=t-vokey-wedge-guide-2",
+  "linkLabel": "실력별 전체 비교"
+}
