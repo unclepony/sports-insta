@@ -1,0 +1,37 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 9
+    },
+    {
+      "key": "outro",
+      "dur": 6.8
+    }
+  ],
+  "episode": "t-launch-monitor-recommend-0",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "launch-monitor-recommend",
+  "madeAt": "2026-12-13",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "런치모니터, 집에서도 쓸 수 있나요? | 초보 골퍼 런치모니터 고르기 #shorts",
+  "description": "▶ 런치모니터 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/launch-monitor-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-launch-monitor-recommend-0\n\nQ. 런치모니터, 집에서도 쓸 수 있나요?\nA. 가능하지만 공이 날아갈 공간과 네트가 필요합니다. 제품마다 필요한 거리가 다르니 판매 페이지를 확인하세요.\n\n초이스골프 가이드 \"스윙 분석기·런치 모니터 추천: 11종 비교 (가민·보이스캐디·랩소도·플라이트스코프·블랙티)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 런치모니터 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/launch-monitor-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-launch-monitor-recommend-0\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #런치모니터추천 #골프팁",
+  "tags": [
+    "런치모니터 추천",
+    "런치모니터 고르는 법",
+    "실내 런치모니터",
+    "골프 스윙 분석기",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/launch-monitor-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-launch-monitor-recommend-0",
+  "linkLabel": "실력별 전체 비교"
+}
