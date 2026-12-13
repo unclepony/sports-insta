@@ -49,7 +49,7 @@
   "compare-launch": "2026-12-11",
   "tips-practice": "2026-12-13",
   "pick-womens-fairway-wood-recommend-advanced": "2026-11-28",
-  "pick-iron-recommend-beginner": "2026-11-22",
+  "pick-iron-recommend-beginner": "2026-12-13",
   "pick-womens-utility-recommend-beginner": "2026-11-26",
   "pick-wedge-recommend-beginner": "2026-11-25",
   "pick-womens-fairway-wood-recommend-pro": "2026-11-29",
@@ -1959,6 +1959,15 @@
    "format": "reel",
    "mediaId": "18121312118325591",
    "permalink": "https://www.instagram.com/reel/Dg4FDlNMaLe/"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "pick-iron-recommend-beginner",
+   "kind": "pick",
+   "category": "iron",
+   "format": "reel",
+   "mediaId": "18454665775180684",
+   "permalink": "https://www.instagram.com/reel/Dg4oXOYhxiT/"
   }
  ],
  "lastGearKind": "pick"
