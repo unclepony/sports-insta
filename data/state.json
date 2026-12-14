@@ -103,7 +103,8 @@
   "tour-lpga-401835177": "2026-11-23",
   "tour-pga-401850981": "2026-11-24",
   "clip-t-driver-recommend-2026-2": "2026-12-02",
-  "tour-pga-401850982": "2026-12-07"
+  "tour-pga-401850982": "2026-12-07",
+  "tour-pga-401909147": "2026-12-14"
  },
  "history": [
   {
@@ -1977,6 +1978,15 @@
    "format": "reel",
    "mediaId": "18199605733396307",
    "permalink": "https://www.instagram.com/reel/Dg5gkz7hBGC/"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "tour-pga-401909147",
+   "kind": "tour",
+   "category": null,
+   "format": "reel",
+   "mediaId": "18112315883344007",
+   "permalink": "https://www.instagram.com/reel/Dg6V1ugtBTd/"
   }
  ],
  "lastGearKind": "pick"

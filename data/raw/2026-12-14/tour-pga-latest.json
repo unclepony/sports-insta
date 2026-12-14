@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T18:18:50.519Z",
+ "fetchedAt": "2026-12-14T02:05:23.989Z",
  "source": "ESPN",
  "kind": "latest",
  "league": "pga",
@@ -7,8 +7,8 @@
  "name": "PGA Tour Q-School presented by Korn Ferry",
  "start": "2026-12-10T05:00Z",
  "end": "2026-12-13T05:00Z",
- "state": "in",
- "detail": "Round 4 - In Progress",
+ "state": "post",
+ "detail": "Final",
  "purse": 1250000,
  "course": {
   "name": "TPC Sawgrass (Dye's Valley Course)",
@@ -17,44 +17,44 @@
  },
  "players": [
   {
-   "id": "5076011",
-   "name": "Adrien Dumont de Chassart",
-   "country": "Belgium",
-   "amateur": false,
-   "pos": "1",
-   "tie": false,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -14,
-   "toParText": "-9",
-   "total": 201,
-   "rounds": [
-    64,
-    70,
-    67,
-    48
-   ],
-   "earnings": 0,
-   "thru": 14
-  },
-  {
    "id": "11385",
    "name": "Rico Hoey",
    "country": "Philippines",
    "amateur": false,
-   "pos": "2",
+   "pos": "1",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -13,
-   "toParText": "-13",
-   "total": 197,
+   "status": "STATUS_FINISH",
+   "toPar": -14,
+   "toParText": "-14",
+   "total": 266,
    "rounds": [
     68,
     65,
     64,
-    50
+    69
    ],
    "earnings": 0,
-   "thru": 13
+   "thru": 18
+  },
+  {
+   "id": "5076011",
+   "name": "Adrien Dumont de Chassart",
+   "country": "Belgium",
+   "amateur": false,
+   "pos": "2",
+   "tie": false,
+   "status": "STATUS_FINISH",
+   "toPar": -13,
+   "toParText": "-13",
+   "total": 267,
+   "rounds": [
+    64,
+    70,
+    67,
+    66
+   ],
+   "earnings": 0,
+   "thru": 18
   },
   {
    "id": "5268628",
@@ -63,78 +63,78 @@
    "amateur": false,
    "pos": "T3",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -11,
-   "toParText": "-6",
-   "total": 204,
+   "toParText": "-11",
+   "total": 269,
    "rounds": [
     69,
     66,
     69,
-    57
+    65
    ],
    "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "5362051",
-   "name": "Luke Potter",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T3",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -11,
-   "toParText": "-7",
-   "total": 203,
-   "rounds": [
-    65,
-    69,
-    69,
-    53
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
-   "id": "9127",
-   "name": "Adam Svensson",
-   "country": "Canada",
-   "amateur": false,
-   "pos": "T3",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -11,
-   "toParText": "-9",
-   "total": 201,
-   "rounds": [
-    67,
-    69,
-    65,
-    51
-   ],
-   "earnings": 0,
-   "thru": 14
+   "thru": 18
   },
   {
    "id": "5234018",
    "name": "Thomas Ponder",
    "country": "USA",
    "amateur": false,
-   "pos": "T6",
+   "pos": "T3",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -10,
-   "toParText": "-8",
-   "total": 202,
+   "status": "STATUS_FINISH",
+   "toPar": -11,
+   "toParText": "-11",
+   "total": 269,
    "rounds": [
     68,
     66,
     68,
-    51
+    67
    ],
    "earnings": 0,
-   "thru": 14
+   "thru": 18
+  },
+  {
+   "id": "11333",
+   "name": "Greyson Sigg",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T3",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -11,
+   "toParText": "-11",
+   "total": 269,
+   "rounds": [
+    71,
+    66,
+    64,
+    68
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "9127",
+   "name": "Adam Svensson",
+   "country": "Canada",
+   "amateur": false,
+   "pos": "T6",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -10,
+   "toParText": "-10",
+   "total": 270,
+   "rounds": [
+    67,
+    69,
+    65,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
   },
   {
    "id": "4691933",
@@ -143,18 +143,38 @@
    "amateur": false,
    "pos": "T6",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -10,
-   "toParText": "-9",
-   "total": 201,
+   "toParText": "-10",
+   "total": 270,
    "rounds": [
     64,
     70,
     67,
-    52
+    69
    ],
    "earnings": 0,
-   "thru": 14
+   "thru": 18
+  },
+  {
+   "id": "5293234",
+   "name": "Filip Jakubcik",
+   "country": "Czechia",
+   "amateur": false,
+   "pos": "T8",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -9,
+   "toParText": "-9",
+   "total": 271,
+   "rounds": [
+    72,
+    69,
+    65,
+    65
+   ],
+   "earnings": 0,
+   "thru": 18
   },
   {
    "id": "5075652",
@@ -197,91 +217,31 @@
    "thru": 18
   },
   {
-   "id": "5293234",
-   "name": "Filip Jakubcik",
-   "country": "Czechia",
-   "amateur": false,
-   "pos": "T8",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -9,
-   "toParText": "-4",
-   "total": 206,
-   "rounds": [
-    72,
-    69,
-    65,
-    57
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "4408315",
-   "name": "Vince Whaley",
+   "id": "5362051",
+   "name": "Luke Potter",
    "country": "USA",
    "amateur": false,
    "pos": "T8",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -9,
-   "toParText": "-7",
-   "total": 203,
-   "rounds": [
-    69,
-    72,
-    62,
-    60
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "4904292",
-   "name": "Brandon Hoelzer",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T8",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -9,
-   "toParText": "-7",
-   "total": 203,
-   "rounds": [
-    69,
-    68,
-    66,
-    51
-   ],
-   "earnings": 0,
-   "thru": 14
-  },
-  {
-   "id": "11333",
-   "name": "Greyson Sigg",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T8",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -9,
    "toParText": "-9",
-   "total": 201,
+   "total": 271,
    "rounds": [
-    71,
-    66,
-    64,
-    50
+    65,
+    69,
+    69,
+    68
    ],
    "earnings": 0,
-   "thru": 13
+   "thru": 18
   },
   {
    "id": "4618114",
    "name": "Chandler Blanchet",
    "country": "USA",
    "amateur": false,
-   "pos": "T14",
+   "pos": "T12",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -8,
@@ -301,7 +261,7 @@
    "name": "Jimmy Stanger",
    "country": "USA",
    "amateur": false,
-   "pos": "T14",
+   "pos": "T12",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -8,
@@ -321,7 +281,7 @@
    "name": "Will Gordon",
    "country": "USA",
    "amateur": false,
-   "pos": "T14",
+   "pos": "T12",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -8,
@@ -341,7 +301,7 @@
    "name": "Ben Martin",
    "country": "USA",
    "amateur": false,
-   "pos": "T14",
+   "pos": "T12",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -8,
@@ -357,91 +317,111 @@
    "thru": 18
   },
   {
-   "id": "5215039",
-   "name": "Luke Clanton",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T14",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -8,
-   "toParText": "-1",
-   "total": 209,
-   "rounds": [
-    70,
-    71,
-    68,
-    59
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "5203535",
-   "name": "Jackson Van Paris",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T14",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -8,
-   "toParText": "-5",
-   "total": 205,
-   "rounds": [
-    67,
-    69,
-    69,
-    63
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "5218150",
-   "name": "John Marshall Butler",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T14",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -8,
-   "toParText": "-5",
-   "total": 205,
-   "rounds": [
-    69,
-    65,
-    71,
-    63
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
    "id": "10793",
    "name": "Thomas Rosenmueller",
    "country": "Germany",
    "amateur": false,
-   "pos": "T14",
+   "pos": "T12",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -8,
-   "toParText": "-5",
-   "total": 205,
+   "toParText": "-8",
+   "total": 272,
    "rounds": [
     67,
     71,
     67,
-    59
+    67
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 18
+  },
+  {
+   "id": "1626",
+   "name": "Bronson Burgoon",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T12",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -8,
+   "toParText": "-8",
+   "total": 272,
+   "rounds": [
+    69,
+    66,
+    69,
+    68
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "4408315",
+   "name": "Vince Whaley",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T12",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -8,
+   "toParText": "-8",
+   "total": 272,
+   "rounds": [
+    69,
+    72,
+    62,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "4339409",
+   "name": "Noah Goodwin",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T12",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -8,
+   "toParText": "-8",
+   "total": 272,
+   "rounds": [
+    65,
+    70,
+    68,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "10047",
+   "name": "Cole Hammer",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T12",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -8,
+   "toParText": "-8",
+   "total": 272,
+   "rounds": [
+    67,
+    71,
+    62,
+    72
+   ],
+   "earnings": 0,
+   "thru": 18
   },
   {
    "id": "5548",
    "name": "Adam Hadwin",
    "country": "Canada",
    "amateur": false,
-   "pos": "T22",
+   "pos": "T21",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -7,
@@ -457,11 +437,51 @@
    "thru": 18
   },
   {
+   "id": "5215039",
+   "name": "Luke Clanton",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T21",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -7,
+   "toParText": "-7",
+   "total": 273,
+   "rounds": [
+    70,
+    71,
+    68,
+    64
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "5136186",
+   "name": "Nick Gabrelcik",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T21",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -7,
+   "toParText": "-7",
+   "total": 273,
+   "rounds": [
+    68,
+    73,
+    67,
+    65
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "4570136",
    "name": "Nicolo Galletti",
    "country": "USA",
    "amateur": false,
-   "pos": "T22",
+   "pos": "T21",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -7,
@@ -481,7 +501,7 @@
    "name": "John VanDerLaan",
    "country": "USA",
    "amateur": false,
-   "pos": "T22",
+   "pos": "T21",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -7,
@@ -501,107 +521,67 @@
    "name": "Takumi Kanaya",
    "country": "Japan",
    "amateur": false,
-   "pos": "T22",
+   "pos": "T21",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -7,
-   "toParText": "-5",
-   "total": 205,
+   "toParText": "-7",
+   "total": 273,
    "rounds": [
     70,
     70,
     65,
-    64
+    68
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
-   "id": "5136186",
-   "name": "Nick Gabrelcik",
+   "id": "5203535",
+   "name": "Jackson Van Paris",
    "country": "USA",
    "amateur": false,
-   "pos": "T22",
+   "pos": "T21",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -7,
-   "toParText": "-2",
-   "total": 208,
+   "toParText": "-7",
+   "total": 273,
    "rounds": [
-    68,
-    73,
     67,
-    57
+    69,
+    69,
+    68
    ],
    "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "1626",
-   "name": "Bronson Burgoon",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T22",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -7,
-   "toParText": "-6",
-   "total": 204,
-   "rounds": [
-    69,
-    66,
-    69,
-    61
-   ],
-   "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
    "id": "10058",
    "name": "Davis Riley",
    "country": "USA",
    "amateur": false,
-   "pos": "T22",
+   "pos": "T21",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -7,
-   "toParText": "-6",
-   "total": 204,
+   "toParText": "-7",
+   "total": 273,
    "rounds": [
     67,
     65,
     72,
-    61
+    69
    ],
    "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "10047",
-   "name": "Cole Hammer",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T22",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -7,
-   "toParText": "-10",
-   "total": 200,
-   "rounds": [
-    67,
-    71,
-    62,
-    53
-   ],
-   "earnings": 0,
-   "thru": 13
+   "thru": 18
   },
   {
    "id": "11383",
    "name": "Max McGreevy",
    "country": "USA",
    "amateur": false,
-   "pos": "T30",
+   "pos": "T29",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -6,
@@ -621,7 +601,7 @@
    "name": "Trent Phillips",
    "country": "USA",
    "amateur": false,
-   "pos": "T30",
+   "pos": "T29",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -6,
@@ -637,84 +617,104 @@
    "thru": 18
   },
   {
-   "id": "4372851",
-   "name": "Taylor Montgomery",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T30",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -6,
-   "toParText": "-5",
-   "total": 205,
-   "rounds": [
-    67,
-    68,
-    70,
-    65
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
    "id": "4375973",
    "name": "Tim Widing",
    "country": "Sweden",
    "amateur": false,
-   "pos": "T30",
+   "pos": "T29",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -6,
-   "toParText": "-5",
-   "total": 205,
+   "toParText": "-6",
+   "total": 274,
    "rounds": [
     68,
     69,
     68,
-    61
+    69
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
    "id": "5291810",
    "name": "Drew Goodman",
    "country": "USA",
    "amateur": false,
-   "pos": "T30",
+   "pos": "T29",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -6,
-   "toParText": "-5",
-   "total": 205,
+   "toParText": "-6",
+   "total": 274,
    "rounds": [
     68,
     68,
     69,
-    61
+    69
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
-   "id": "4339409",
-   "name": "Noah Goodwin",
+   "id": "4372851",
+   "name": "Taylor Montgomery",
    "country": "USA",
    "amateur": false,
-   "pos": "T30",
+   "pos": "T29",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -6,
-   "toParText": "-7",
-   "total": 203,
+   "toParText": "-6",
+   "total": 274,
    "rounds": [
-    65,
-    70,
+    67,
     68,
-    58
+    70,
+    69
    ],
    "earnings": 0,
-   "thru": 15
+   "thru": 18
+  },
+  {
+   "id": "5218150",
+   "name": "John Marshall Butler",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T29",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -6,
+   "toParText": "-6",
+   "total": 274,
+   "rounds": [
+    69,
+    65,
+    71,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "4904292",
+   "name": "Brandon Hoelzer",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T29",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -6,
+   "toParText": "-6",
+   "total": 274,
+   "rounds": [
+    69,
+    68,
+    66,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
   },
   {
    "id": "9144",
@@ -797,71 +797,51 @@
    "thru": 18
   },
   {
-   "id": "9951",
-   "name": "Carl Yuan",
-   "country": "China",
-   "amateur": false,
-   "pos": "T36",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -5,
-   "toParText": "-5",
-   "total": 205,
-   "rounds": [
-    68,
-    71,
-    66,
-    66
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
    "id": "4364735",
    "name": "Joey Savoie",
    "country": "Canada",
    "amateur": false,
    "pos": "T36",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -5,
    "toParText": "-5",
-   "total": 205,
+   "total": 275,
    "rounds": [
     68,
     73,
     64,
-    62
+    70
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
-   "id": "5364557",
-   "name": "Ryan Voois",
-   "country": "USA",
+   "id": "9951",
+   "name": "Carl Yuan",
+   "country": "China",
    "amateur": false,
    "pos": "T36",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -5,
-   "toParText": "-6",
-   "total": 204,
+   "toParText": "-5",
+   "total": 275,
    "rounds": [
     68,
-    69,
-    67,
-    58
+    71,
+    66,
+    70
    ],
    "earnings": 0,
-   "thru": 15
+   "thru": 18
   },
   {
    "id": "5289828",
    "name": "Frankie Harris",
    "country": "USA",
    "amateur": false,
-   "pos": "T43",
+   "pos": "T42",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -4,
@@ -881,7 +861,7 @@
    "name": "Harry Higgs",
    "country": "USA",
    "amateur": false,
-   "pos": "T43",
+   "pos": "T42",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -4,
@@ -897,11 +877,31 @@
    "thru": 18
   },
   {
+   "id": "4047",
+   "name": "Ryo Ishikawa",
+   "country": "Japan",
+   "amateur": false,
+   "pos": "T42",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -4,
+   "toParText": "-4",
+   "total": 276,
+   "rounds": [
+    71,
+    69,
+    69,
+    67
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "10588",
    "name": "Jeremy Paul",
    "country": "Germany",
    "amateur": false,
-   "pos": "T43",
+   "pos": "T42",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -4,
@@ -921,7 +921,7 @@
    "name": "Roger Sloan",
    "country": "Canada",
    "amateur": false,
-   "pos": "T43",
+   "pos": "T42",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -4,
@@ -937,91 +937,31 @@
    "thru": 18
   },
   {
-   "id": "11342",
-   "name": "Harrison Endycott",
-   "country": "Australia",
-   "amateur": false,
-   "pos": "T43",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -4,
-   "toParText": "-1",
-   "total": 209,
-   "rounds": [
-    70,
-    70,
-    69,
-    63
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "4047",
-   "name": "Ryo Ishikawa",
-   "country": "Japan",
-   "amateur": false,
-   "pos": "T43",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -4,
-   "toParText": "-1",
-   "total": 209,
-   "rounds": [
-    71,
-    69,
-    69,
-    63
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "5482073",
-   "name": "Ian Simon",
+   "id": "5364557",
+   "name": "Ryan Voois",
    "country": "USA",
    "amateur": false,
-   "pos": "T43",
+   "pos": "T42",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -4,
-   "toParText": "E",
-   "total": 210,
+   "toParText": "-4",
+   "total": 276,
    "rounds": [
-    67,
-    71,
-    72,
-    58
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "4683965",
-   "name": "Travis Trace",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T43",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -4,
-   "toParText": "-9",
-   "total": 201,
-   "rounds": [
-    64,
     68,
     69,
-    58
+    67,
+    72
    ],
    "earnings": 0,
-   "thru": 14
+   "thru": 18
   },
   {
    "id": "5404309",
    "name": "Daniel Svärd",
    "country": "Sweden",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -3,
@@ -1037,11 +977,91 @@
    "thru": 18
   },
   {
+   "id": "10562",
+   "name": "Hayden Springer",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T48",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -3,
+   "toParText": "-3",
+   "total": 277,
+   "rounds": [
+    70,
+    70,
+    70,
+    67
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "11105",
+   "name": "Kyle Westmoreland",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T48",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -3,
+   "toParText": "-3",
+   "total": 277,
+   "rounds": [
+    71,
+    68,
+    71,
+    67
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "5007905",
+   "name": "Logan McAllister",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T48",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -3,
+   "toParText": "-3",
+   "total": 277,
+   "rounds": [
+    66,
+    72,
+    72,
+    67
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "11342",
+   "name": "Harrison Endycott",
+   "country": "Australia",
+   "amateur": false,
+   "pos": "T48",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -3,
+   "toParText": "-3",
+   "total": 277,
+   "rounds": [
+    70,
+    70,
+    69,
+    68
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "4594413",
    "name": "Jinichiro Kozuma",
    "country": "Japan",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -3,
@@ -1061,7 +1081,7 @@
    "name": "Jackson Chandler",
    "country": "USA",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -3,
@@ -1081,7 +1101,7 @@
    "name": "Hank Lebioda",
    "country": "USA",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -3,
@@ -1101,7 +1121,7 @@
    "name": "Brett Roberts",
    "country": "USA",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -3,
@@ -1117,91 +1137,51 @@
    "thru": 18
   },
   {
-   "id": "5145590",
-   "name": "Yusaku Hosono",
-   "country": "Japan",
-   "amateur": false,
-   "pos": "T51",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -3,
-   "toParText": "-1",
-   "total": 209,
-   "rounds": [
-    72,
-    71,
-    66,
-    64
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "5144000",
-   "name": "Ryan Cole",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T51",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -3,
-   "toParText": "-2",
-   "total": 208,
-   "rounds": [
-    69,
-    72,
-    67,
-    65
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
    "id": "4423323",
    "name": "Dylan Wu",
    "country": "USA",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -3,
-   "toParText": "-5",
-   "total": 205,
+   "toParText": "-3",
+   "total": 277,
    "rounds": [
     66,
     70,
     69,
-    68
+    72
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
-   "id": "11105",
-   "name": "Kyle Westmoreland",
+   "id": "4683965",
+   "name": "Travis Trace",
    "country": "USA",
    "amateur": false,
-   "pos": "T51",
+   "pos": "T48",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": -3,
-   "toParText": "E",
-   "total": 210,
+   "toParText": "-3",
+   "total": 277,
    "rounds": [
-    71,
+    64,
     68,
-    71,
-    59
+    69,
+    76
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
    "id": "4426186",
    "name": "Patrick Flavin",
    "country": "USA",
    "amateur": false,
-   "pos": "T60",
+   "pos": "T59",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -2,
@@ -1221,7 +1201,7 @@
    "name": "Cameron Tankersley",
    "country": "USA",
    "amateur": false,
-   "pos": "T60",
+   "pos": "T59",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -2,
@@ -1237,11 +1217,71 @@
    "thru": 18
   },
   {
+   "id": "5482073",
+   "name": "Ian Simon",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T59",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 278,
+   "rounds": [
+    67,
+    71,
+    72,
+    68
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "4375977",
+   "name": "Pontus Nyholm",
+   "country": "Sweden",
+   "amateur": false,
+   "pos": "T59",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 278,
+   "rounds": [
+    66,
+    69,
+    75,
+    68
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "5145590",
+   "name": "Yusaku Hosono",
+   "country": "Japan",
+   "amateur": false,
+   "pos": "T59",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 278,
+   "rounds": [
+    72,
+    71,
+    66,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "10933",
    "name": "Trevor Cone",
    "country": "USA",
    "amateur": false,
-   "pos": "T60",
+   "pos": "T59",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -2,
@@ -1257,11 +1297,51 @@
    "thru": 18
   },
   {
+   "id": "5144000",
+   "name": "Ryan Cole",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T59",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 278,
+   "rounds": [
+    69,
+    72,
+    67,
+    70
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "4935264",
+   "name": "Mitchell Meissner",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T59",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -2,
+   "toParText": "-2",
+   "total": 278,
+   "rounds": [
+    70,
+    71,
+    66,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "5327842",
    "name": "Quentin Debove",
    "country": "France",
    "amateur": false,
-   "pos": "T60",
+   "pos": "T59",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -2,
@@ -1281,7 +1361,7 @@
    "name": "Chan Kim",
    "country": "USA",
    "amateur": false,
-   "pos": "T60",
+   "pos": "T59",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -2,
@@ -1301,7 +1381,7 @@
    "name": "Justin Biwer",
    "country": "USA",
    "amateur": false,
-   "pos": "T60",
+   "pos": "T59",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -2,
@@ -1317,111 +1397,11 @@
    "thru": 18
   },
   {
-   "id": "9600",
-   "name": "Paul Peterson",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T60",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -2,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    71,
-    69,
-    70,
-    60
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "5007905",
-   "name": "Logan McAllister",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T60",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -2,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    66,
-    72,
-    72,
-    60
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "4375977",
-   "name": "Pontus Nyholm",
-   "country": "Sweden",
-   "amateur": false,
-   "pos": "T60",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -2,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    66,
-    69,
-    75,
-    60
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "4935264",
-   "name": "Mitchell Meissner",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T60",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -2,
-   "toParText": "-3",
-   "total": 207,
-   "rounds": [
-    70,
-    71,
-    66,
-    63
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "10562",
-   "name": "Hayden Springer",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T60",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -2,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    70,
-    70,
-    70,
-    56
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
    "id": "4358083",
    "name": "Patrick Fishburn",
    "country": "USA",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T70",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -1,
@@ -1441,7 +1421,7 @@
    "name": "Daniel Wetterich",
    "country": "USA",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T70",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -1,
@@ -1461,7 +1441,7 @@
    "name": "Julian Suri",
    "country": "USA",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T70",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -1,
@@ -1481,7 +1461,7 @@
    "name": "Sanghun Shin",
    "country": "South Korea",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T70",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -1,
@@ -1497,11 +1477,51 @@
    "thru": 18
   },
   {
+   "id": "5289820",
+   "name": "Sebastian Moss",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T70",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -1,
+   "toParText": "-1",
+   "total": 279,
+   "rounds": [
+    70,
+    72,
+    68,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "9600",
+   "name": "Paul Peterson",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T70",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": -1,
+   "toParText": "-1",
+   "total": 279,
+   "rounds": [
+    71,
+    69,
+    70,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "5296630",
    "name": "Carson Bacha",
    "country": "USA",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T70",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -1,
@@ -1521,7 +1541,7 @@
    "name": "Brendon Jelley",
    "country": "USA",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T70",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": -1,
@@ -1537,51 +1557,31 @@
    "thru": 18
   },
   {
-   "id": "5289820",
-   "name": "Sebastian Moss",
-   "country": "USA",
+   "id": "5317179",
+   "name": "Charlie Crockett",
+   "country": "England",
    "amateur": false,
-   "pos": "T71",
+   "pos": "T78",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -1,
+   "status": "STATUS_FINISH",
+   "toPar": 0,
    "toParText": "E",
-   "total": 210,
+   "total": 280,
    "rounds": [
-    70,
-    72,
-    68,
-    65
+    65,
+    73,
+    79,
+    63
    ],
    "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "10596",
-   "name": "Matthieu Pavon",
-   "country": "France",
-   "amateur": false,
-   "pos": "T71",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": -1,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    67,
-    71,
-    72,
-    61
-   ],
-   "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
    "id": "5076005",
    "name": "Andrew Beckler",
    "country": "USA",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1601,7 +1601,7 @@
    "name": "Michael Feagles",
    "country": "USA",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1621,7 +1621,7 @@
    "name": "Owen Stamper",
    "country": "USA",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1641,7 +1641,7 @@
    "name": "Will Cannon",
    "country": "USA",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1661,7 +1661,7 @@
    "name": "Kensei Hirata",
    "country": "Japan",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1681,7 +1681,7 @@
    "name": "William Sides",
    "country": "USA",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1701,7 +1701,7 @@
    "name": "Peter Malnati",
    "country": "USA",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1721,7 +1721,7 @@
    "name": "Tommy Cocha",
    "country": "Argentina",
    "amateur": false,
-   "pos": "T79",
+   "pos": "T78",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 0,
@@ -1797,6 +1797,26 @@
    "thru": 18
   },
   {
+   "id": "5291812",
+   "name": "Charlie Nikitas",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T87",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 1,
+   "toParText": "+1",
+   "total": 281,
+   "rounds": [
+    70,
+    68,
+    75,
+    68
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "4918119",
    "name": "Étienne Papineau",
    "country": "Canada",
@@ -1837,6 +1857,26 @@
    "thru": 18
   },
   {
+   "id": "3683",
+   "name": "Rafael Campos",
+   "country": "Puerto Rico",
+   "amateur": false,
+   "pos": "T87",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 1,
+   "toParText": "+1",
+   "total": 281,
+   "rounds": [
+    70,
+    73,
+    67,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "4633",
    "name": "Tyson Alexander",
    "country": "USA",
@@ -1851,6 +1891,66 @@
     71,
     70,
     69,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "5902",
+   "name": "Joseph Bramlett",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T87",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 1,
+   "toParText": "+1",
+   "total": 281,
+   "rounds": [
+    70,
+    70,
+    70,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "5362052",
+   "name": "Jase Summy",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T87",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 1,
+   "toParText": "+1",
+   "total": 281,
+   "rounds": [
+    70,
+    69,
+    71,
+    71
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "10596",
+   "name": "Matthieu Pavon",
+   "country": "France",
+   "amateur": false,
+   "pos": "T87",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 1,
+   "toParText": "+1",
+   "total": 281,
+   "rounds": [
+    67,
+    71,
+    72,
     71
    ],
    "earnings": 0,
@@ -1897,71 +1997,11 @@
    "thru": 18
   },
   {
-   "id": "3683",
-   "name": "Rafael Campos",
-   "country": "Puerto Rico",
-   "amateur": false,
-   "pos": "T87",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 1,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    70,
-    73,
-    67,
-    67
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "5362052",
-   "name": "Jase Summy",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T87",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 1,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    70,
-    69,
-    71,
-    63
-   ],
-   "earnings": 0,
-   "thru": 16
-  },
-  {
-   "id": "5902",
-   "name": "Joseph Bramlett",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T87",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 1,
-   "toParText": "E",
-   "total": 210,
-   "rounds": [
-    70,
-    70,
-    70,
-    59
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
    "id": "6066",
    "name": "Luke Guthrie",
    "country": "USA",
    "amateur": false,
-   "pos": "T98",
+   "pos": "T100",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 2,
@@ -1981,7 +2021,7 @@
    "name": "Jake Peacock",
    "country": "USA",
    "amateur": false,
-   "pos": "T98",
+   "pos": "T100",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 2,
@@ -2001,7 +2041,7 @@
    "name": "Jesper Svensson",
    "country": "Sweden",
    "amateur": false,
-   "pos": "T98",
+   "pos": "T100",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 2,
@@ -2017,11 +2057,31 @@
    "thru": 18
   },
   {
+   "id": "5454888",
+   "name": "Seonghyeon An",
+   "country": "South Korea",
+   "amateur": true,
+   "pos": "T100",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 2,
+   "toParText": "+2",
+   "total": 282,
+   "rounds": [
+    69,
+    71,
+    72,
+    70
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "5044433",
    "name": "Santiago de la Fuente",
    "country": "Mexico",
    "amateur": false,
-   "pos": "T98",
+   "pos": "T100",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 2,
@@ -2041,107 +2101,27 @@
    "name": "Jorge Fernández Valdés",
    "country": "Argentina",
    "amateur": false,
-   "pos": "T98",
+   "pos": "T100",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 2,
-   "toParText": "-1",
-   "total": 209,
-   "rounds": [
-    69,
-    71,
-    69,
-    69
-   ],
-   "earnings": 0,
-   "thru": 17
-  },
-  {
-   "id": "5291812",
-   "name": "Charlie Nikitas",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T98",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 2,
-   "toParText": "+3",
-   "total": 213,
-   "rounds": [
-    70,
-    68,
-    75,
-    57
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
-   "id": "5454888",
-   "name": "Seonghyeon An",
-   "country": "South Korea",
-   "amateur": true,
-   "pos": "T98",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 2,
    "toParText": "+2",
-   "total": 212,
+   "total": 282,
    "rounds": [
     69,
     71,
-    72,
-    58
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
-   "id": "3793",
-   "name": "Kevin Tway",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T98",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 2,
-   "toParText": "+1",
-   "total": 211,
-   "rounds": [
-    71,
     69,
-    71,
-    59
+    73
    ],
    "earnings": 0,
-   "thru": 15
-  },
-  {
-   "id": "5317179",
-   "name": "Charlie Crockett",
-   "country": "England",
-   "amateur": false,
-   "pos": "T98",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 2,
-   "toParText": "+7",
-   "total": 217,
-   "rounds": [
-    65,
-    73,
-    79,
-    49
-   ],
-   "earnings": 0,
-   "thru": 14
+   "thru": 18
   },
   {
    "id": "5196947",
    "name": "Brandon Berry",
    "country": "USA",
    "amateur": false,
-   "pos": "T107",
+   "pos": "T106",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 3,
@@ -2161,7 +2141,7 @@
    "name": "Davis Chatfield",
    "country": "USA",
    "amateur": false,
-   "pos": "T107",
+   "pos": "T106",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 3,
@@ -2177,11 +2157,31 @@
    "thru": 18
   },
   {
+   "id": "9531",
+   "name": "Robby Shelton",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T106",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 3,
+   "toParText": "+3",
+   "total": 283,
+   "rounds": [
+    70,
+    70,
+    74,
+    69
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "5147936",
    "name": "Chad Sewell",
    "country": "USA",
    "amateur": false,
-   "pos": "T107",
+   "pos": "T106",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 3,
@@ -2197,11 +2197,31 @@
    "thru": 18
   },
   {
+   "id": "3793",
+   "name": "Kevin Tway",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T106",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 3,
+   "toParText": "+3",
+   "total": 283,
+   "rounds": [
+    71,
+    69,
+    71,
+    72
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
    "id": "5270693",
    "name": "Patrick Sheehan",
    "country": "USA",
    "amateur": false,
-   "pos": "T107",
+   "pos": "T106",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 3,
@@ -2221,27 +2241,47 @@
    "name": "William Love",
    "country": "USA",
    "amateur": false,
-   "pos": "T107",
+   "pos": "T106",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 3,
-   "toParText": "-2",
-   "total": 208,
+   "toParText": "+3",
+   "total": 283,
    "rounds": [
     69,
     71,
     68,
+    75
+   ],
+   "earnings": 0,
+   "thru": 18
+  },
+  {
+   "id": "5132256",
+   "name": "Ben Carr",
+   "country": "USA",
+   "amateur": false,
+   "pos": "T113",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 4,
+   "toParText": "+4",
+   "total": 284,
+   "rounds": [
+    70,
+    69,
+    78,
     67
    ],
    "earnings": 0,
-   "thru": 16
+   "thru": 18
   },
   {
    "id": "5070143",
    "name": "Christiaan Maas",
    "country": "South Africa",
    "amateur": false,
-   "pos": "T112",
+   "pos": "T113",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 4,
@@ -2257,71 +2297,11 @@
    "thru": 18
   },
   {
-   "id": "2283",
-   "name": "Brice Garnett",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T112",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 4,
-   "toParText": "+1",
-   "total": 211,
-   "rounds": [
-    69,
-    69,
-    73,
-    61
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
-   "id": "5482077",
-   "name": "Paul Chang",
-   "country": "China",
-   "amateur": false,
-   "pos": "T112",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 4,
-   "toParText": "+1",
-   "total": 211,
-   "rounds": [
-    71,
-    66,
-    74,
-    61
-   ],
-   "earnings": 0,
-   "thru": 15
-  },
-  {
-   "id": "9531",
-   "name": "Robby Shelton",
-   "country": "USA",
-   "amateur": false,
-   "pos": "T112",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 4,
-   "toParText": "+4",
-   "total": 214,
-   "rounds": [
-    70,
-    70,
-    74,
-    54
-   ],
-   "earnings": 0,
-   "thru": 14
-  },
-  {
    "id": "4358081",
    "name": "Alejandro Tosti",
    "country": "Argentina",
    "amateur": false,
-   "pos": "T116",
+   "pos": "T115",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 5,
@@ -2341,7 +2321,7 @@
    "name": "Barend Botha",
    "country": "South Africa",
    "amateur": false,
-   "pos": "T116",
+   "pos": "T115",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 5,
@@ -2361,7 +2341,7 @@
    "name": "Joey Vrzich",
    "country": "USA",
    "amateur": false,
-   "pos": "T116",
+   "pos": "T115",
    "tie": true,
    "status": "STATUS_FINISH",
    "toPar": 5,
@@ -2377,24 +2357,44 @@
    "thru": 18
   },
   {
-   "id": "5132256",
-   "name": "Ben Carr",
+   "id": "2283",
+   "name": "Brice Garnett",
    "country": "USA",
    "amateur": false,
-   "pos": "T116",
+   "pos": "T115",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 5,
-   "toParText": "+7",
-   "total": 217,
+   "toParText": "+5",
+   "total": 285,
    "rounds": [
-    70,
     69,
-    78,
-    52
+    69,
+    73,
+    74
    ],
    "earnings": 0,
-   "thru": 14
+   "thru": 18
+  },
+  {
+   "id": "5482077",
+   "name": "Paul Chang",
+   "country": "China",
+   "amateur": false,
+   "pos": "T115",
+   "tie": true,
+   "status": "STATUS_FINISH",
+   "toPar": 5,
+   "toParText": "+5",
+   "total": 285,
+   "rounds": [
+    71,
+    66,
+    74,
+    74
+   ],
+   "earnings": 0,
+   "thru": 18
   },
   {
    "id": "10411",
@@ -2523,18 +2523,18 @@
    "amateur": false,
    "pos": "T120",
    "tie": true,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 6,
-   "toParText": "E",
-   "total": 210,
+   "toParText": "+6",
+   "total": 286,
    "rounds": [
     73,
     69,
     68,
-    72
+    76
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "4870467",
@@ -2863,26 +2863,26 @@
    "amateur": false,
    "pos": "143",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 11,
-   "toParText": "+13",
-   "total": 223,
+   "toParText": "+11",
+   "total": 291,
    "rounds": [
     78,
     74,
     71,
-    64
+    68
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "5344444",
    "name": "Alex Price",
    "country": "USA",
    "amateur": false,
-   "pos": "T144",
-   "tie": true,
+   "pos": "144",
+   "tie": false,
    "status": "STATUS_FINISH",
    "toPar": 12,
    "toParText": "+12",
@@ -2901,20 +2901,20 @@
    "name": "Blaine Hale Jr.",
    "country": "USA",
    "amateur": false,
-   "pos": "T144",
-   "tie": true,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 12,
-   "toParText": "+12",
-   "total": 222,
+   "pos": "145",
+   "tie": false,
+   "status": "STATUS_FINISH",
+   "toPar": 13,
+   "toParText": "+13",
+   "total": 293,
    "rounds": [
     76,
     75,
     71,
-    66
+    71
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "7158",
@@ -2923,18 +2923,18 @@
    "amateur": false,
    "pos": "146",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 14,
    "toParText": "+14",
-   "total": 224,
+   "total": 294,
    "rounds": [
     76,
     74,
     74,
-    66
+    70
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "5215041",
@@ -2983,18 +2983,18 @@
    "amateur": false,
    "pos": "149",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_FINISH",
    "toPar": 18,
-   "toParText": "+15",
-   "total": 225,
+   "toParText": "+18",
+   "total": 298,
    "rounds": [
     78,
     76,
     71,
-    69
+    73
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "5191436",
@@ -3003,18 +3003,18 @@
    "amateur": false,
    "pos": "150",
    "tie": false,
-   "status": "STATUS_IN_PROGRESS",
-   "toPar": 20,
-   "toParText": "+17",
-   "total": 227,
+   "status": "STATUS_FINISH",
+   "toPar": 22,
+   "toParText": "+22",
+   "total": 302,
    "rounds": [
     78,
     76,
     73,
-    69
+    75
    ],
    "earnings": 0,
-   "thru": 17
+   "thru": 18
   },
   {
    "id": "10863",
