@@ -12,7 +12,23 @@ export function igConfig() {
   return userId && token ? { userId, token } : null;
 }
 
-async function call(method, path, params, { token }) {
+// 인스타가 잠깐 내는 오류(code 1·2 'An unknown error' 등, is_transient)는 30초 쉬고 다시 시도한다.
+// 조회(GET)와 컨테이너 만들기(POST …/media)만 — 만들기는 게시가 아니라 겹쳐도 안 올라간다.
+// media_publish·DELETE 는 두 번 올라가거나 지워질 수 있어 다시 시도하지 않는다.
+// (2026-12-14 12:30 회차가 POST /media code 1 로 실패해 그날 3편만 올라감)
+async function call(method, path, params, cfg, tries = 3) {
+  const retryable = method === 'GET' || (method === 'POST' && /\/media$/.test(path));
+  for (let i = 1; ; i++) {
+    try { return await callOnce(method, path, params, cfg); }
+    catch (e) {
+      if (!retryable || !e.transient || i >= tries) throw e;
+      console.warn(`${e.message} — 잠깐 오류로 보고 30초 뒤 다시 시도 (${i}/${tries - 1})`);
+      await sleep(30e3);
+    }
+  }
+}
+
+async function callOnce(method, path, params, { token }) {
   const url = new URL(`${BASE}/${path}`);
   const body = new URLSearchParams({ ...params, access_token: token });
   const res = method === 'GET'
@@ -21,7 +37,10 @@ async function call(method, path, params, { token }) {
   const json = await res.json().catch(() => ({}));
   if (!res.ok || json.error) {
     // 토큰이 오류 메시지에 섞여 나오지 않게 메시지·코드만
-    throw new Error(`인스타 API ${path}: ${json.error?.message || res.status} (code ${json.error?.code ?? '-'})`);
+    const err = new Error(`인스타 API ${path}: ${json.error?.message || res.status} (code ${json.error?.code ?? '-'})`);
+    const c = json.error?.code;
+    err.transient = json.error?.is_transient === true || c === 1 || c === 2 || res.status >= 500;
+    throw err;
   }
   return json;
 }
