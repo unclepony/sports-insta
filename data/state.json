@@ -33,7 +33,7 @@
   "compare-rangefinder": "2026-12-08",
   "tour-pga-401850917": "2026-10-26",
   "tips-rangefinder": "2026-12-09",
-  "pick-utility-recommend-intermediate": "2026-11-22",
+  "pick-utility-recommend-intermediate": "2026-12-14",
   "compare-bag": "2026-12-09",
   "tips-glove": "2026-12-11",
   "pick-utility-recommend-advanced": "2026-11-23",
@@ -1987,6 +1987,15 @@
    "format": "reel",
    "mediaId": "18112315883344007",
    "permalink": "https://www.instagram.com/reel/Dg6V1ugtBTd/"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "pick-utility-recommend-intermediate",
+   "kind": "pick",
+   "category": "utility",
+   "format": "reel",
+   "mediaId": "18028487933714447",
+   "permalink": "https://www.instagram.com/reel/Dg7SYZOoXK4/"
   }
  ],
  "lastGearKind": "pick"
