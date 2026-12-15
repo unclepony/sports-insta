@@ -77,7 +77,7 @@
   "pick-putter-recommend-beginner": "2026-12-08",
   "pick-rangefinder-recommend-pro": "2026-12-06",
   "pick-womens-driver-recommend-pro": "2026-11-07",
-  "pick-putter-recommend-intermediate": "2026-11-07",
+  "pick-putter-recommend-intermediate": "2026-12-15",
   "pick-golf-shoes-recommend": "2026-11-07",
   "pick-putter-recommend-advanced": "2026-11-08",
   "pick-golf-watch-recommend-beginner": "2026-11-08",
@@ -2014,6 +2014,15 @@
    "format": "reel",
    "mediaId": "18206348893386758",
    "permalink": "https://www.instagram.com/reel/Dg9iVpDNRaU/"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "pick-putter-recommend-intermediate",
+   "kind": "pick",
+   "category": "putter",
+   "format": "reel",
+   "mediaId": "18157519705553782",
+   "permalink": "https://www.instagram.com/reel/Dg90g4zBMo8/"
   }
  ],
  "lastGearKind": "pick"
