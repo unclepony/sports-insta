@@ -179,6 +179,13 @@ async function sendMetrics({ date: day, account, posts }) {
 }
 
 // 지표를 모은 시각 기준 올린 지 몇 시간
+// 인스타 시각(UTC '2026-12-15T16:56:14+0000') → 한국 'MM-DD HH:MM'
+function kstAt(at) {
+  const t = new Date(String(at).replace(/\+0000$/, 'Z'));
+  if (Number.isNaN(t.getTime())) return String(at).slice(0, 10);
+  return new Date(t.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('T', ' ');
+}
+
 function ageHours(ins, x) {
   const now = Date.parse(ins.capturedAt || '');
   const at = Date.parse(x.at.replace(/\+0000$/, 'Z'));
@@ -265,8 +272,9 @@ async function report() {
     ins?.account && 'biography' in ins.account ? `- 프로필 소개: ${ins.account.biography ? JSON.stringify(ins.account.biography.replace(/\s+/g, ' ').trim()) : '확인 못 함(빈 값 또는 API 오류)'}` : '',
     dailyWeek(),
     funnel30(),
+    // 올린 시각은 한국 시간으로 — x.at 은 UTC(+0000)라 앞 10자만 자르면 새벽 게시가 전날로 찍혔다(2026-12-16, state.history 날짜와 어긋남)
     // '올린 뒤'는 지표를 모은 시각 기준 — 몇 시간 안 된 게시물의 도달 0·5 를 급락으로 잘못 읽지 않게(2026-10-31)
-    ins?.posts?.length ? `\n## 최근 게시물 (30일)\n| 날짜 | 게시물 | 형식 | 올린 뒤 | 도달 | 첫 3초 건너뛰기 | 저장 | 공유 |\n|---|---|---|---|---|---|---|---|\n${ins.posts.slice(0, 10).map((x) => `| ${x.at.slice(0, 10)} | ${x.post || '-'} | ${x.format || x.type} | ${ageHours(ins, x)} | ${x.reach ?? '-'} | ${x.reach > 0 && typeof x.reels_skip_rate === 'number' ? x.reels_skip_rate + '%' : '-'} | ${x.saved ?? '-'} | ${x.shares ?? '-'} |`).join('\n')}` : '',
+    ins?.posts?.length ? `\n## 최근 게시물 (30일)\n| 올린 시각(한국) | 게시물 | 형식 | 올린 뒤 | 도달 | 첫 3초 건너뛰기 | 저장 | 공유 |\n|---|---|---|---|---|---|---|---|\n${ins.posts.slice(0, 10).map((x) => `| ${kstAt(x.at)} | ${x.post || '-'} | ${x.format || x.type} | ${ageHours(ins, x)} | ${x.reach ?? '-'} | ${x.reach > 0 && typeof x.reels_skip_rate === 'number' ? x.reels_skip_rate + '%' : '-'} | ${x.saved ?? '-'} | ${x.shares ?? '-'} |`).join('\n')}` : '',
     ins?.posts?.length ? kindSummary(ins) : '',
     remainingSummary(),
     ins?.posts?.some((x) => x.recentComments?.length) ? `\n## 최근 댓글 (정정 요청 확인용)\n${ins.posts.flatMap((x) => (x.recentComments || []).map((c) => `- ${x.post || x.id}: ${c.text.replace(/\s+/g, ' ').slice(0, 120)}`)).slice(0, 20).join('\n')}` : '',
