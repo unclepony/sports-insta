@@ -1,11 +1,11 @@
 {
  "date": "2026-12-16",
- "capturedAt": "2026-12-16T04:52:42.879Z",
+ "capturedAt": "2026-12-16T06:19:53.839Z",
  "account": {
   "followers": 7,
-  "mediaCount": 217,
+  "mediaCount": 218,
   "username": "choicegolfgear",
-  "reach": 628,
+  "reach": 741,
   "profile_views": 1,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-15",
-   "reach": 429,
+   "reach": 539,
    "profile_views": 1,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18096798257212676",
-   "at": "2026-12-16T04:51:42+0000",
+   "id": "18200303392400952",
+   "at": "2026-12-16T06:18:56+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg_yV8GJHgv/",
-   "post": "pick-iron-recommend-intermediate",
+   "permalink": "https://www.instagram.com/reel/Dg_8UeyhQow/",
+   "post": "pick-wedge-recommend-beginner",
    "kind": "pick",
-   "category": "iron",
+   "category": "wedge",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18096798257212676",
+   "at": "2026-12-16T04:51:42+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg_yV8GJHgv/",
+   "post": "pick-iron-recommend-intermediate",
+   "kind": "pick",
+   "category": "iron",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 109,
+   "views": 118,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5437,
+   "ig_reels_video_view_total_time": 592682,
+   "reels_skip_rate": 69.7,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -678,26 +701,6 @@
    "ig_reels_avg_watch_time": 3768,
    "ig_reels_video_view_total_time": 407023,
    "reels_skip_rate": 79.6
-  },
-  {
-   "id": "17895620094454912",
-   "at": "2026-12-08T08:26:16+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgrkhhMCze-/",
-   "post": "tips-shoes",
-   "kind": "tips",
-   "category": "shoes",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 34,
-   "views": 38,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2136,
-   "ig_reels_video_view_total_time": 74789,
-   "reels_skip_rate": 85.7
   }
  ]
 }
