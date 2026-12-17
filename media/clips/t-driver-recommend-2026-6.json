@@ -1,0 +1,37 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 14.8
+    },
+    {
+      "key": "outro",
+      "dur": 6.6
+    }
+  ],
+  "episode": "t-driver-recommend-2026-6",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "driver-recommend-2026",
+  "madeAt": "2026-12-17",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "키가 작으면 드라이버를 줄여야 하나요? | 초보 골퍼 드라이버 고르기 #shorts",
+  "description": "▶ 드라이버 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/driver-recommend-2026?utm_source=youtube&utm_medium=video&utm_campaign=t-driver-recommend-2026-6\n\nQ. 키가 작으면 드라이버를 줄여야 하나요?\nA. 꼭 줄일 필요는 없지만, 클럽이 길게 느껴지고 정타가 잘 안 맞으면 그립을 조금 내려 잡아 보세요. 길이를 줄이면 휘두를 때 무게 느낌도 달라지니 매장에서 상담받고 조정하는 것이 좋습니다.\n\n초이스골프 가이드 \"2026 남성 드라이버 추천: 초보~프로 78종 비교 (Qi35·G440·GT·퀀텀·Qi4D)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 드라이버 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/driver-recommend-2026?utm_source=youtube&utm_medium=video&utm_campaign=t-driver-recommend-2026-6\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #드라이버추천 #골프팁",
+  "tags": [
+    "드라이버 추천",
+    "드라이버 길이",
+    "드라이버 그립 내려잡기",
+    "드라이버 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/driver-recommend-2026?utm_source=youtube&utm_medium=video&utm_campaign=t-driver-recommend-2026-6",
+  "linkLabel": "실력별 전체 비교"
+}
