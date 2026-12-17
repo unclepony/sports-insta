@@ -335,7 +335,7 @@ function dailyWeek() {
   }
   if (!n) return '';
   const ratio = reach ? ((pv / reach) * 100).toFixed(2) : '-';
-  return `\n## 최근 7일 하루 값 (그날 마지막 수집 기준)\n| 날짜 | 도달 | 프로필 방문 | 링크 클릭 | 올린 편(한국 날짜, 한도 ${DAILY_MAX}) | 수집 |\n|---|---|---|---|---|---|\n${rows.join('\n')}\n- ${n}일 합: 도달 ${reach} · 프로필 방문 ${pv} (${ratio}%) · 링크 클릭 ${taps}\n- 날짜 주의: 인스타 집계일은 사이트 통계('캠페인: ig') 날짜보다 하루 앞서 찍힌다(링크 클릭 11/12↔사이트 11/13, 11/16↔11/17 — 2건 모두). 한국 하루로 물어도 인스타가 미국 서부 시간 하루로 묶는 것으로 추정. 사이트와 맞춰 볼 때는 하루 밀어서 본다.\n`;
+  return `\n## 최근 7일 하루 값 (그날 마지막 수집 기준)\n| 날짜 | 도달 | 프로필 방문 | 링크 클릭 | 올린 편(한국 날짜, 한도 ${DAILY_MAX}) | 수집 |\n|---|---|---|---|---|---|\n${rows.join('\n')}\n- ${n}일 합: 도달 ${reach} · 프로필 방문 ${pv} (${ratio}%) · 링크 클릭 ${taps}\n- 날짜 주의: 11월 2건은 인스타 집계일이 사이트 통계('캠페인: ig') 날짜보다 하루 앞서 찍혔다(링크 클릭 11/12↔사이트 11/13, 11/16↔11/17). 한국 하루로 물어도 인스타가 미국 서부 시간 하루(겨울 KST 17시, 여름 16시에 끊김)로 묶는 것으로 추정. 사이트와 맞춰 볼 때는 같은 날·다음 날을 둘 다 본다(12/12·12/13 클릭은 같은 날 사이트 방문과 맞음 — 17시 전 클릭만 하루 밀리는 것으로 추정).\n`;
 }
 
 // 30일 깔때기: 인스타 링크 클릭(인스타 집계일) → 사이트 인스타 방문(다음 KST 날짜) → 쿠팡 이동 — 2026-11-21 in-1121-1.
@@ -346,7 +346,7 @@ function funnel30() {
   const gp = [process.env.GOLF_PRICE_DIR, 'golf-price', '../golf-price'].filter(Boolean).map((d) => new URL(`${d.replace(/\/$/, '')}/data/stats/`, ROOT)).find((u) => existsSync(u));
   const IG = ['캠페인: ig', '인스타그램', '캠페인: instagram'];
   let n = 0, reach = 0, pv = 0, taps = 0, visits = 0, outs = 0, statDays = 0;
-  const hits = [];
+  const hits = [], land = {}, seen = {};
   for (let i = 30; i >= 1; i--) {
     const day = add(date, -i);
     const f = new URL(`data/insights/${add(day, 1)}.json`, ROOT);
@@ -361,14 +361,23 @@ function funnel30() {
       vis = IG.reduce((s, k) => s + (by.ref?.[k] || 0), 0);
       out = IG.reduce((s, k) => s + (by.outref?.[k] || 0), 0);
       visits += vis; outs += out;
+      // 인스타 손님이 처음 들어온 쪽(refland)과 둘러본 쪽(act) — 다음 수를 고를 때 '어디로 들어와 어디서 멈췄나'를 보려고(2026-12-17 낮 관제탑).
+      for (const [key, c] of Object.entries(by.refland || {})) { const [r, path] = key.split('|'); if (IG.includes(r) && path) land[path] = (land[path] || 0) + c; }
+      for (const [key, c] of Object.entries(by.act || {})) { const [r, path] = key.split('|'); if (IG.includes(r) && path) seen[path] = (seen[path] || 0) + c; }
     }
-    if (t || vis || out) hits.push(`| ${day} → ${add(day, 1)} | ${t} | ${sf && existsSync(sf) ? vis : '-'} | ${sf && existsSync(sf) ? out : '-'} |`);
+    // 같은 KST 날짜 사이트 방문도 같이 적는다(2026-12-17 낮 관제탑): 11월 두 건은 다음 날에 짝이 맞았지만 12/12·12/13 클릭은 같은 날(12/12·12/13) 방문과 맞았다.
+    // 인스타 하루가 미국 서부 자정(KST 17시)에 끊긴다고 보면(추정) 17시 전 클릭은 다음 날, 17시 뒤 클릭은 같은 날로 보인다 → 하루 밀기 하나로는 '짝 안 맞음'을 잘못 낸다.
+    const sf0 = gp && new URL(`${day}.json`, gp);
+    const vis0 = sf0 && existsSync(sf0) ? IG.reduce((s, k) => s + ((readJson(sf0).by || {}).ref?.[k] || 0), 0) : null;
+    if (t || vis || out || vis0) hits.push(`| ${day} → ${add(day, 1)} | ${t} | ${vis0 ?? '-'} | ${sf && existsSync(sf) ? vis : '-'} | ${sf && existsSync(sf) ? out : '-'} |`);
   }
   if (!n) return '';
   // 기간을 적어 둔다(2026-11-22 in-1122-1): 창이 매일 하루씩 밀려 전날 보고와 방문 수가 달라지는 이유(예: 10/23 1방문이 빠짐)가 보이게.
   const site = gp ? `사이트 인스타 방문 ${visits} → 쿠팡 이동 ${outs} (사이트 통계 ${statDays}일)` : '사이트 통계 없음(golf-price 폴더를 못 찾음)';
   const span = `인스타 집계일 ${add(date, -30)}~${add(date, -1)}(값 있는 날 ${n}일) · 사이트 날짜 ${add(date, -29)}~${date}(파일 ${statDays}일, 오늘 파일은 수집 시각까지만)`;
-  return `\n## 30일 깔때기 (인스타 → 초이스골프 → 쿠팡)\n- 인스타 ${n}일: 도달 ${reach} → 프로필 방문 ${pv} (${reach ? ((pv / reach) * 100).toFixed(2) : '-'}%) → 링크 클릭 ${taps} → ${site}\n${hits.length ? `| 인스타 집계일 → 사이트 날짜 | 링크 클릭 | 사이트 인스타 방문 | 쿠팡 이동 |\n|---|---|---|---|\n${hits.join('\n')}\n` : '- 링크 클릭·인스타 방문이 있던 날 없음\n'}- 사이트 방문 = golf-price 통계 ref 의 '캠페인: ig'+'인스타그램'+'캠페인: instagram', 쿠팡 이동 = outref 같은 칸. 인스타 집계일은 하루 밀어 맞춘다.\n- 기간: ${span}\n`;
+  const top = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([p, c]) => `${p} ${c}`).join(' · ') || '-';
+  const paths = gp && visits ? `- 인스타 손님이 들어온 쪽: ${top(land)}\n- 인스타 손님이 둘러본 쪽(조작 수): ${top(seen)}\n` : '';
+  return `\n## 30일 깔때기 (인스타 → 초이스골프 → 쿠팡)\n- 인스타 ${n}일: 도달 ${reach} → 프로필 방문 ${pv} (${reach ? ((pv / reach) * 100).toFixed(2) : '-'}%) → 링크 클릭 ${taps} → ${site}\n${hits.length ? `| 인스타 집계일 → 다음 날 | 링크 클릭 | 사이트 인스타 방문(같은 날) | 사이트 인스타 방문(다음 날) | 쿠팡 이동(다음 날) |\n|---|---|---|---|---|\n${hits.join('\n')}\n` : '- 링크 클릭·인스타 방문이 있던 날 없음\n'}${paths}- 사이트 방문 = golf-price 통계 ref 의 '캠페인: ig'+'인스타그램'+'캠페인: instagram', 쿠팡 이동 = outref 같은 칸. 합계는 다음 날로 맞춘 값이다. 짝은 같은 날·다음 날 둘 다 본다(인스타 하루가 KST 17시에 끊기는 것으로 추정 — 11월 2건은 다음 날, 12/12·12/13 2건은 같은 날에 맞음).\n- 기간: ${span}\n`;
 }
 
 // 프로필 링크 클릭 = profile_links_taps(연락처 버튼 등) + website_clicks(소개의 사이트 링크) — 2026-11-20 in-1120-1.
