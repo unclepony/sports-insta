@@ -1,11 +1,11 @@
 {
  "date": "2026-12-19",
- "capturedAt": "2026-12-18T16:29:12.436Z",
+ "capturedAt": "2026-12-18T18:01:04.916Z",
  "account": {
   "followers": 8,
-  "mediaCount": 227,
+  "mediaCount": 228,
   "username": "choicegolfgear",
-  "reach": 625,
+  "reach": 693,
   "profile_views": 6,
   "profile_links_taps": 0,
   "website_clicks": 1,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-18",
-   "reach": 123,
+   "reach": 188,
    "profile_views": 0,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "17887980042527343",
-   "at": "2026-12-18T16:28:14+0000",
+   "id": "18107477639433878",
+   "at": "2026-12-18T18:00:00+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhGLpBeB5h0/",
-   "post": "pick-womens-fairway-wood-recommend-advanced",
+   "permalink": "https://www.instagram.com/reel/DhGWIsvCjTr/",
+   "post": "pick-womens-utility-recommend-advanced",
    "kind": "pick",
-   "category": "wood",
+   "category": "utility",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "17887980042527343",
+   "at": "2026-12-18T16:28:14+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhGLpBeB5h0/",
+   "post": "pick-womens-fairway-wood-recommend-advanced",
+   "kind": "pick",
+   "category": "wood",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 65,
+   "views": 82,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2826,
+   "ig_reels_video_view_total_time": 180874,
+   "reels_skip_rate": 65.8,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -678,26 +701,6 @@
    "ig_reels_avg_watch_time": 1946,
    "ig_reels_video_view_total_time": 200527,
    "reels_skip_rate": 85.4
-  },
-  {
-   "id": "18244470775318496",
-   "at": "2026-12-11T03:44:47+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgyytCjBxqA/",
-   "post": "pick-driver-recommend-2026-advanced",
-   "kind": "pick",
-   "category": "driver",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 111,
-   "views": 123,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4503,
-   "ig_reels_video_view_total_time": 499904,
-   "reels_skip_rate": 62.2
   }
  ]
 }

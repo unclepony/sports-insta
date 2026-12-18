@@ -57,7 +57,7 @@
   "pick-womens-utility-recommend-intermediate": "2026-12-18",
   "tour-lpga-401835174": "2026-11-01",
   "pick-iron-recommend-advanced": "2026-12-17",
-  "pick-womens-utility-recommend-advanced": "2026-11-28",
+  "pick-womens-utility-recommend-advanced": "2026-12-19",
   "tour-pga-401850978": "2026-11-02",
   "pick-wedge-recommend-intermediate": "2026-11-28",
   "pick-iron-recommend-pro": "2026-12-18",
@@ -2140,6 +2140,15 @@
    "format": "reel",
    "mediaId": "17887980042527343",
    "permalink": "https://www.instagram.com/reel/DhGLpBeB5h0/"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "pick-womens-utility-recommend-advanced",
+   "kind": "pick",
+   "category": "utility",
+   "format": "reel",
+   "mediaId": "18107477639433878",
+   "permalink": "https://www.instagram.com/reel/DhGWIsvCjTr/"
   }
  ],
  "lastGearKind": "pick"
