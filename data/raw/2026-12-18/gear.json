@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T02:33:56.669Z",
+ "fetchedAt": "2026-12-18T09:59:03.671Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -21235,6 +21235,40 @@
     "rocket": true,
     "checked": "2026-12-18"
    }
+  },
+  {
+   "id": "titleist-performance-quarter-bag",
+   "category": "bag",
+   "name": "타이틀리스트 퍼포먼스 쿼터백 (TB25PQB)",
+   "summary": "타이틀리스트 퍼포먼스 쿼터백(TB25PQB, 아쿠쉬네트코리아 정품 표기)으로 클럽 몇 자루를 담는 작은 하프백입니다. 무게·칸 수는 판매처 확인.",
+   "points": [
+    "하프백(상품명)",
+    "퍼포먼스 쿼터백(상품명)",
+    "타이틀리스트"
+   ],
+   "pick": {
+    "title": "[아쿠쉬네트코리아 정품] 타이틀리스트 2025 퍼포먼스 쿼터백 TB25PQB",
+    "price": 156050,
+    "rocket": true,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "taylormade-cirque-women-cart",
+   "category": "bag",
+   "name": "테일러메이드 서크 여성 경량 캐디백 (2026)",
+   "summary": "테일러메이드 2026년형 여성용 서크(Cirque) 캐디백(TL900)입니다. 크기·칸 수·무게는 판매처 확인.",
+   "points": [
+    "캐디백(상품명)",
+    "여성용(상품명)",
+    "테일러메이드"
+   ],
+   "pick": {
+    "title": "테일러메이드 2026 서크 여성 캐디백 Cirque TL900",
+    "price": 220000,
+    "rocket": false,
+    "checked": "2026-12-18"
+   }
   }
  ],
  "guides": [
@@ -39050,7 +39084,7 @@
   },
   {
    "slug": "golf-bag-recommend",
-   "title": "골프백 추천: 스탠드백·캐디백 66종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)",
+   "title": "골프백 추천: 스탠드백·캐디백 68종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)",
    "gender": "공용",
    "updated": "2026-10-16",
    "criteria": [
@@ -40449,6 +40483,45 @@
       "칸 수·무게는 판매처 확인"
      ],
      "verdict": "가벼운 스탠드백을 원하는 분께",
+     "scores": [
+      4,
+      4,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "titleist-performance-quarter-bag",
+     "skill": null,
+     "role": "타이틀리스트 연습장용 하프백",
+     "forWhom": "클럽 몇 자루만 들고 연습장·파3 에 가는 분",
+     "pros": [
+      "가볍게 들고 다니는 작은 하프백입니다"
+     ],
+     "cons": [
+      "풀세트는 들어가지 않습니다",
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "연습장에 몇 자루만 들고 갈 때",
+     "scores": [
+      2,
+      5,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "taylormade-cirque-women-cart",
+     "skill": null,
+     "role": "테일러메이드 여성 캐디백",
+     "forWhom": "카트 라운드용 여성 캐디백을 찾는 분",
+     "pros": [
+      "테일러메이드 여성용 캐디백입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "테일러메이드 여성 캐디백을 원하는 분께",
      "scores": [
       4,
       4,

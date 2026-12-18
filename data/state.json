@@ -79,7 +79,7 @@
   "pick-womens-driver-recommend-pro": "2026-12-17",
   "pick-putter-recommend-intermediate": "2026-12-15",
   "pick-golf-shoes-recommend": "2026-11-07",
-  "pick-putter-recommend-advanced": "2026-11-08",
+  "pick-putter-recommend-advanced": "2026-12-18",
   "pick-golf-watch-recommend-beginner": "2026-11-08",
   "pick-launch-monitor-recommend-beginner": "2026-11-08",
   "tour-lpga-401835175": "2026-11-08",
@@ -2122,6 +2122,15 @@
    "format": "reel",
    "mediaId": "18113506901637339",
    "permalink": "https://www.instagram.com/reel/DhEsT96hWer/"
+  },
+  {
+   "date": "2026-12-18",
+   "id": "pick-putter-recommend-advanced",
+   "kind": "pick",
+   "category": "putter",
+   "format": "reel",
+   "mediaId": "18124663226073181",
+   "permalink": "https://www.instagram.com/reel/DhFfTnPB1Ib/"
   }
  ],
  "lastGearKind": "pick"
