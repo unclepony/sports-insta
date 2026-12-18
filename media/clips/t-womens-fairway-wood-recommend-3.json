@@ -1,0 +1,39 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 15.3
+    },
+    {
+      "key": "outro",
+      "dur": 6.4
+    }
+  ],
+  "episode": "t-womens-fairway-wood-recommend-3",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "womens-fairway-wood-recommend",
+  "madeAt": "2026-12-18",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "시니어 여성에게 맞는 우드는? | 초보 골퍼 우드 고르기 #shorts",
+  "description": "▶ 우드 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/womens-fairway-wood-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-womens-fairway-wood-recommend-3\n\nQ. 시니어 여성에게 맞는 우드는?\nA. 스윙이 느려졌다면 가볍고 로프트가 높은 우드가 공을 띄우기 쉽습니다. 부드러운 L 샤프트에 7번이나 9번 우드처럼 로프트가 높은 모델이 도움이 됩니다. 긴 아이언이나 유틸리티 대신 쓰는 경우도 많습니다.\n\n초이스골프 가이드 \"여성 페어웨이 우드 추천: 초보~프로 57종 비교 (젝시오·GLE4·Qi35·엘리트)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 우드 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/womens-fairway-wood-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-womens-fairway-wood-recommend-3\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #우드추천 #골프팁",
+  "tags": [
+    "우드 추천",
+    "시니어 여성 우드",
+    "여성 우드 추천",
+    "7번 우드",
+    "9번 우드",
+    "우드 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/womens-fairway-wood-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-womens-fairway-wood-recommend-3",
+  "linkLabel": "실력별 전체 비교"
+}
