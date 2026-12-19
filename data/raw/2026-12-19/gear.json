@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T02:25:34.790Z",
+ "fetchedAt": "2026-12-19T09:35:22.216Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -15932,9 +15932,9 @@
    ],
    "pick": {
     "title": "[언더아머] UA 아이소-칠 여성 골프 글러브",
-    "price": 20000,
+    "price": 33400,
     "rocket": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-19"
    }
   },
   {
@@ -16679,7 +16679,7 @@
     "title": "[공식매장정품] 데상트 골프 남성 양피 왼손 장갑 DR32MFGL72",
     "price": 55040,
     "rocket": false,
-    "checked": "2026-12-03"
+    "checked": "2026-12-19"
    }
   },
   {
@@ -21298,6 +21298,40 @@
    "pick": {
     "title": "지포어골프화 남성 GFORE 갤리밴터 스노우 방수 골프신발",
     "price": 350000,
+    "rocket": false,
+    "checked": "2026-12-19"
+   }
+  },
+  {
+   "id": "pelz-putting-tutor",
+   "category": "practice",
+   "name": "펠츠 골프 퍼팅 튜터 (DP4007)",
+   "summary": "쇼트게임 교습가 데이브 펠츠의 브랜드 펠츠 골프(PELZ GOLF)의 퍼팅 튜터(DP4007)로, 퍼팅 매트 위에서 공이 출발하는 방향과 스트로크를 점검하는 연습 도구입니다(상품명 기준).",
+   "points": [
+    "퍼팅 출발 방향·스트로크 점검(상품명 기준)",
+    "모델 DP4007(상품명 기준)",
+    "매트 위에서 쓰는 실내 연습용"
+   ],
+   "pick": {
+    "title": "PELZ GOLF 펠즈 골프 퍼팅 튜터 DP4007 골프연습 매트",
+    "price": 106400,
+    "rocket": false,
+    "checked": "2026-12-19"
+   }
+  },
+  {
+   "id": "eyeline-putting-mirror",
+   "category": "practice",
+   "name": "아이라인골프 엣지 퍼팅 미러",
+   "summary": "아이라인골프(EyeLine Golf)의 엣지 퍼팅 미러로, 어드레스 때 눈과 공의 위치, 어깨 정렬을 거울로 확인하는 퍼팅 연습 도구입니다(상품명 기준).",
+   "points": [
+    "거울로 눈·공 위치 확인",
+    "어드레스 정렬 점검",
+    "작아서 들고 다니기 쉬움"
+   ],
+   "pick": {
+    "title": "아이라인골프 엣지퍼팅미러(Edge Putting Mirror)",
+    "price": 65000,
     "rocket": false,
     "checked": "2026-12-19"
    }
@@ -42349,7 +42383,7 @@
   },
   {
    "slug": "practice-gear-recommend",
-   "title": "골프 연습용품 추천: 스윙 연습기·퍼팅·네트 207종 비교 (SKLZ·래그샷·오렌지윕·제로펏·위너스피릿·인버디)",
+   "title": "골프 연습용품 추천: 스윙 연습기·퍼팅·네트 209종 비교 (SKLZ·래그샷·오렌지윕·제로펏·위너스피릿·인버디)",
    "gender": "공용",
    "updated": "2026-10-16",
    "criteria": [
@@ -46725,6 +46759,48 @@
       4,
       4,
       3,
+      3
+     ]
+    },
+    {
+     "id": "pelz-putting-tutor",
+     "skill": "중급",
+     "role": "퍼팅 방향 점검",
+     "forWhom": "짧은 퍼팅에서 공이 자꾸 한쪽으로 빠지는 골퍼",
+     "pros": [
+      "출발 방향 반복 점검",
+      "실내 사용"
+     ],
+     "cons": [
+      "사양 판매처 확인",
+      "거리감 연습은 따로 필요"
+     ],
+     "verdict": "퍼팅 방향을 다듬으려는 중급 이상 골퍼에게 맞습니다.",
+     "scores": [
+      4,
+      4,
+      4,
+      3
+     ]
+    },
+    {
+     "id": "eyeline-putting-mirror",
+     "skill": "초심자",
+     "role": "퍼팅 자세 점검",
+     "forWhom": "어드레스 때 눈 위치와 정렬이 매번 달라지는 골퍼",
+     "pros": [
+      "셋업 바로 확인",
+      "휴대 간편"
+     ],
+     "cons": [
+      "사양 판매처 확인",
+      "스트로크 속도는 못 봄"
+     ],
+     "verdict": "퍼팅 셋업을 일정하게 만들려는 모든 실력의 골퍼에게 맞습니다.",
+     "scores": [
+      4,
+      5,
+      5,
       3
      ]
     }
