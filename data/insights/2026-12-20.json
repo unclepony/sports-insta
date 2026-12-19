@@ -1,11 +1,11 @@
 {
  "date": "2026-12-20",
- "capturedAt": "2026-12-19T15:35:35.421Z",
+ "capturedAt": "2026-12-19T17:29:33.439Z",
  "account": {
   "followers": 9,
-  "mediaCount": 231,
+  "mediaCount": 232,
   "username": "choicegolfgear",
-  "reach": 544,
+  "reach": 646,
   "profile_views": 1,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-19",
-   "reach": 107,
+   "reach": 209,
    "profile_views": 0,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18020073572992818",
-   "at": "2026-12-19T15:34:39+0000",
+   "id": "18000082865843469",
+   "at": "2026-12-19T17:27:52+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhIqTPbS37d/",
-   "post": "pick-womens-fairway-wood-recommend-pro",
+   "permalink": "https://www.instagram.com/reel/DhI3QbjSvpK/",
+   "post": "pick-womens-utility-recommend-pro",
    "kind": "pick",
-   "category": "wood",
+   "category": "utility",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18020073572992818",
+   "at": "2026-12-19T15:34:39+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhIqTPbS37d/",
+   "post": "pick-womens-fairway-wood-recommend-pro",
+   "kind": "pick",
+   "category": "wood",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 102,
+   "views": 107,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3260,
+   "ig_reels_video_view_total_time": 332522,
+   "reels_skip_rate": 75.5,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -678,26 +701,6 @@
    "ig_reels_avg_watch_time": 1703,
    "ig_reels_video_view_total_time": 165263,
    "reels_skip_rate": 89.7
-  },
-  {
-   "id": "18078445946764394",
-   "at": "2026-12-12T03:36:10+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg1WhbBhw7v/",
-   "post": "compare-practice-2026-12-12",
-   "kind": "compare",
-   "category": "practice",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 108,
-   "views": 110,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2653,
-   "ig_reels_video_view_total_time": 286626,
-   "reels_skip_rate": 77.8
   }
  ]
 }
