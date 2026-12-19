@@ -52,7 +52,7 @@
   "pick-iron-recommend-beginner": "2026-12-13",
   "pick-womens-utility-recommend-beginner": "2026-12-17",
   "pick-wedge-recommend-beginner": "2026-12-16",
-  "pick-womens-fairway-wood-recommend-pro": "2026-11-29",
+  "pick-womens-fairway-wood-recommend-pro": "2026-12-20",
   "pick-iron-recommend-intermediate": "2026-12-16",
   "pick-womens-utility-recommend-intermediate": "2026-12-18",
   "tour-lpga-401835174": "2026-11-01",
@@ -2167,6 +2167,15 @@
    "format": "reel",
    "mediaId": "18133214158882426",
    "permalink": "https://www.instagram.com/reel/DhIBWXMwSHS/"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "pick-womens-fairway-wood-recommend-pro",
+   "kind": "pick",
+   "category": "wood",
+   "format": "reel",
+   "mediaId": "18020073572992818",
+   "permalink": "https://www.instagram.com/reel/DhIqTPbS37d/"
   }
  ],
  "lastGearKind": "pick"
