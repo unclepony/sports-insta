@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T02:26:19.621Z",
+ "fetchedAt": "2026-12-21T11:05:50.893Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -5351,9 +5351,9 @@
    ],
    "pick": {
     "title": "코브라 울트라라이트 프로 스탠드 골프백",
-    "price": 599000,
+    "price": 445800,
     "rocket": false,
-    "checked": "2026-11-21"
+    "checked": "2026-12-21"
    }
   },
   {
@@ -21384,6 +21384,91 @@
     "title": "(배송기간1일) 온오프 남자 6I 아이언 세트 CBT526 (5번~9번 + #P)",
     "price": 1518000,
     "rocket": false,
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "id": "ping-sporty-ev-wheel-women-cart",
+   "category": "bag",
+   "name": "핑 스포티 EV 휠 캐디백 (여성용)",
+   "summary": "핑(삼양인터내셔날) 스포티 EV 여성용 바퀴형(휠) 캐디백(2026년, 상품명)입니다. 크기·칸 수·무게는 판매처 확인.",
+   "points": [
+    "바퀴형 캐디백(상품명)",
+    "여성용(상품명)",
+    "핑"
+   ],
+   "pick": {
+    "title": "핑 스포티 EV 여성 캐디백 바퀴형 삼양인터내셔날정품 2026년",
+    "price": 375000,
+    "rocket": false,
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "id": "ping-sporty-qd-wheel-women-cart",
+   "category": "bag",
+   "name": "핑 스포티 QD 휠 캐디백 (여성용)",
+   "summary": "핑(삼양인터내셔날) 스포티 QD 여성용 바퀴형(휠) 캐디백(2026년, 상품명)입니다. 크기·칸 수·무게는 판매처 확인.",
+   "points": [
+    "바퀴형 캐디백(상품명)",
+    "여성용(상품명)",
+    "핑"
+   ],
+   "pick": {
+    "title": "핑 스포티 QD 여성 캐디백 바퀴형 삼양인터내셔날정품 2026년",
+    "price": 580000,
+    "rocket": false,
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "id": "bridgestone-cb2525-stand",
+   "category": "bag",
+   "name": "브리지스톤 경량 스탠드백 CB2525 (2025)",
+   "summary": "브리지스톤(국내 석교상사) 2025년형 경량 스탠드백 CB2525입니다. 무게·칸 수는 판매처 확인.",
+   "points": [
+    "스탠드백(상품명)",
+    "경량(상품명)",
+    "브리지스톤"
+   ],
+   "pick": {
+    "title": "브리지스톤 경량 스탠드백 2025신제품 편리한 휴대성 스타일리시한 골프백 CB2525",
+    "price": 226280,
+    "rocket": false,
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "id": "srixon-versatile-cart",
+   "category": "bag",
+   "name": "스릭슨 버서타일 캐디백 GGC-23105I",
+   "summary": "스릭슨(던롭스포츠코리아) 버서타일 캐디백 GGC-23105I입니다. 크기·무게는 판매처 확인.",
+   "points": [
+    "캐디백(상품명)",
+    "버서타일(상품명)",
+    "스릭슨"
+   ],
+   "pick": {
+    "title": "스릭슨 버서타일 골프 캐디백 GGC-23105I",
+    "price": 203200,
+    "rocket": true,
+    "checked": "2026-12-21"
+   }
+  },
+  {
+   "id": "xxio-ggc-x164-cart",
+   "category": "bag",
+   "name": "젝시오 어센틱 경량 캐디백 GGC-X164",
+   "summary": "젝시오(던롭) 어센틱 경량 캐디백 GGC-X164입니다. 크기·무게는 판매처 확인.",
+   "points": [
+    "경량 캐디백(상품명)",
+    "GGC-X164(상품명)",
+    "젝시오"
+   ],
+   "pick": {
+    "title": "젝시오 Golf NEW 어쎈틱 경량 캐디백 AP SS GGC-X164",
+    "price": 155300,
+    "rocket": true,
     "checked": "2026-12-21"
    }
   }
@@ -39307,7 +39392,7 @@
   },
   {
    "slug": "golf-bag-recommend",
-   "title": "골프백 추천: 스탠드백·캐디백 68종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)",
+   "title": "골프백 추천: 스탠드백·캐디백 73종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)",
    "gender": "공용",
    "updated": "2026-10-16",
    "criteria": [
@@ -40748,6 +40833,101 @@
      "scores": [
       4,
       4,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "ping-sporty-ev-wheel-women-cart",
+     "skill": null,
+     "role": "핑 여성 휠 캐디백",
+     "forWhom": "끌고 다니는 바퀴형 여성 캐디백을 찾는 분",
+     "pros": [
+      "핑 스포티 라인 여성용 바퀴형 캐디백입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "바퀴 달린 핑 여성 캐디백을 원하는 분께",
+     "scores": [
+      4,
+      4,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "ping-sporty-qd-wheel-women-cart",
+     "skill": null,
+     "role": "핑 여성 휠 캐디백",
+     "forWhom": "수납을 넉넉히 원하는 여성 골퍼",
+     "pros": [
+      "핑 스포티 라인 여성용 바퀴형 캐디백입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "바퀴 달린 핑 여성 캐디백(상위 가격대)을 원하는 분께",
+     "scores": [
+      4,
+      4,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "bridgestone-cb2525-stand",
+     "skill": null,
+     "role": "브리지스톤 경량 스탠드백",
+     "forWhom": "메고 걷는 경량 스탠드백을 찾는 분",
+     "pros": [
+      "브리지스톤 경량 스탠드백입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "가벼운 일본 브랜드 스탠드백을 원하는 분께",
+     "scores": [
+      3,
+      4,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "srixon-versatile-cart",
+     "skill": null,
+     "role": "스릭슨 실속 캐디백",
+     "forWhom": "합리적인 가격의 캐디백을 찾는 분",
+     "pros": [
+      "스릭슨 버서타일 라인 캐디백입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "실속형 브랜드 캐디백을 원하는 분께",
+     "scores": [
+      4,
+      3,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "xxio-ggc-x164-cart",
+     "skill": null,
+     "role": "젝시오 캐디백",
+     "forWhom": "젝시오 클럽과 맞춘 캐디백을 찾는 분",
+     "pros": [
+      "젝시오 라인 캐디백입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "젝시오 사용자에게",
+     "scores": [
+      4,
+      3,
       3,
       3
      ]
