@@ -80,7 +80,7 @@
   "pick-putter-recommend-intermediate": "2026-12-15",
   "pick-golf-shoes-recommend": "2026-11-07",
   "pick-putter-recommend-advanced": "2026-12-18",
-  "pick-golf-watch-recommend-beginner": "2026-11-08",
+  "pick-golf-watch-recommend-beginner": "2026-12-23",
   "pick-launch-monitor-recommend-beginner": "2026-11-08",
   "tour-lpga-401835175": "2026-11-08",
   "pick-putter-recommend-pro": "2026-12-19",
@@ -2284,6 +2284,15 @@
    "format": "reel",
    "mediaId": "18084736439737426",
    "permalink": "https://www.instagram.com/reel/DhQnElWCJ_t/"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "pick-golf-watch-recommend-beginner",
+   "kind": "pick",
+   "category": "gps",
+   "format": "reel",
+   "mediaId": "18011519456791417",
+   "permalink": "https://www.instagram.com/reel/DhQ1v7xhfcU/"
   }
  ],
  "lastGearKind": "pick"
