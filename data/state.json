@@ -87,7 +87,7 @@
   "pick-golf-shoes-recommend-intermediate": "2026-12-23",
   "tour-pga-401850979": "2026-11-09",
   "pick-golf-watch-recommend-intermediate": "2026-11-10",
-  "pick-golf-bag-recommend": "2026-11-10",
+  "pick-golf-bag-recommend": "2026-12-23",
   "pick-golf-watch-recommend-pro": "2026-11-11",
   "pick-golf-glove-recommend": "2026-11-12",
   "pick-practice-gear-recommend-beginner": "2026-11-12",
@@ -2302,6 +2302,15 @@
    "format": "reel",
    "mediaId": "18043109327890050",
    "permalink": "https://www.instagram.com/reel/DhRqgxYBBmp/"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "pick-golf-bag-recommend",
+   "kind": "pick",
+   "category": "bag",
+   "format": "reel",
+   "mediaId": "18461854630135706",
+   "permalink": "https://www.instagram.com/reel/DhScjT7siKk/"
   }
  ],
  "lastGearKind": "pick"
