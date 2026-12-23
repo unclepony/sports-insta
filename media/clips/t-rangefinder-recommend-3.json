@@ -1,0 +1,37 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 16.2
+    },
+    {
+      "key": "outro",
+      "dur": 6.9
+    }
+  ],
+  "episode": "t-rangefinder-recommend-3",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "rangefinder-recommend",
+  "madeAt": "2026-12-23",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "거리측정기 깃대 안 잡힐 때, 두 손으로 잡으세요 | 초보 골퍼 거리측정기 고르기 #shorts",
+  "description": "▶ 거리측정기 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/rangefinder-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-rangefinder-recommend-3\n\nQ. 거리측정기로 깃대가 잘 안 잡혀요\nA. 두 손으로 잡고 팔꿈치를 몸에 붙이면 흔들림이 줄어듭니다. 깃대를 잡으면 진동이나 표시로 알려 주는 기능이 있는 제품을 고르면 초보도 쉽게 쓸 수 있습니다. 깃대 뒤에 나무가 있으면 더 가까운 대상을 잡는 모드를 쓰세요.\n\n초이스골프 가이드 \"골프 거리측정기 추천: 실력·가격대별 35종 비교 (부쉬넬·니콘·보이스캐디·골프버디·캐디톡)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 거리측정기 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/rangefinder-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-rangefinder-recommend-3\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #거리측정기추천 #골프팁",
+  "tags": [
+    "거리측정기 추천",
+    "거리측정기 사용법",
+    "거리측정기 깃대",
+    "거리측정기 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/rangefinder-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-rangefinder-recommend-3",
+  "linkLabel": "실력별 전체 비교"
+}
