@@ -9,7 +9,7 @@
   "pick-fairway-wood-recommend-beginner": "2026-12-12",
   "compare-iron": "2026-12-22",
   "clip-t-iron-recommend-0": "2026-10-20",
-  "tips-iron": "2026-12-03",
+  "tips-iron": "2026-12-24",
   "pick-driver-recommend-2026-intermediate": "2026-12-10",
   "compare-putter": "2026-12-24",
   "tips-wedge": "2026-12-05",
@@ -2320,7 +2320,16 @@
    "format": "reel",
    "mediaId": "18159102331534732",
    "permalink": "https://www.instagram.com/reel/DhTKzaXvci9/"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "tips-iron",
+   "kind": "tips",
+   "category": "iron",
+   "format": "reel",
+   "mediaId": "18091952072715493",
+   "permalink": "https://www.instagram.com/reel/DhTYF7dysmX/"
   }
  ],
- "lastGearKind": "compare"
+ "lastGearKind": "tips"
 }
