@@ -81,7 +81,7 @@
   "pick-golf-shoes-recommend": "2026-11-07",
   "pick-putter-recommend-advanced": "2026-12-18",
   "pick-golf-watch-recommend-beginner": "2026-12-23",
-  "pick-launch-monitor-recommend-beginner": "2026-11-08",
+  "pick-launch-monitor-recommend-beginner": "2026-12-23",
   "tour-lpga-401835175": "2026-11-08",
   "pick-putter-recommend-pro": "2026-12-19",
   "pick-golf-shoes-recommend-intermediate": "2026-12-23",
@@ -2293,6 +2293,15 @@
    "format": "reel",
    "mediaId": "18011519456791417",
    "permalink": "https://www.instagram.com/reel/DhQ1v7xhfcU/"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "pick-launch-monitor-recommend-beginner",
+   "kind": "pick",
+   "category": "launch",
+   "format": "reel",
+   "mediaId": "18043109327890050",
+   "permalink": "https://www.instagram.com/reel/DhRqgxYBBmp/"
   }
  ],
  "lastGearKind": "pick"
