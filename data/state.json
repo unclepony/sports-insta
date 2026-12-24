@@ -104,7 +104,8 @@
   "tour-pga-401850981": "2026-11-24",
   "clip-t-driver-recommend-2026-2": "2026-12-02",
   "tour-pga-401850982": "2026-12-07",
-  "tour-pga-401909147": "2026-12-14"
+  "tour-pga-401909147": "2026-12-14",
+  "pick-golf-shoes-recommend-advanced": "2026-12-24"
  },
  "history": [
   {
@@ -2338,6 +2339,15 @@
    "format": "reel",
    "mediaId": "17908121673374454",
    "permalink": "https://www.instagram.com/reel/DhUP6LxTFye/"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "pick-golf-shoes-recommend-advanced",
+   "kind": "pick",
+   "category": "shoes",
+   "format": "reel",
+   "mediaId": "17906823903386465",
+   "permalink": "https://www.instagram.com/reel/DhVCDAppvCU/"
   }
  ],
  "lastGearKind": "pick"
