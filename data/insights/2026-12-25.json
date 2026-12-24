@@ -1,12 +1,12 @@
 {
  "date": "2026-12-25",
- "capturedAt": "2026-12-24T17:26:59.979Z",
+ "capturedAt": "2026-12-24T19:23:49.077Z",
  "account": {
   "followers": 10,
-  "mediaCount": 251,
+  "mediaCount": 252,
   "username": "choicegolfgear",
-  "reach": 542,
-  "profile_views": 0,
+  "reach": 608,
+  "profile_views": 1,
   "profile_links_taps": 0,
   "website_clicks": 0,
   "follows_and_unfollows": null,
@@ -14,21 +14,21 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-24",
-   "reach": 164,
-   "profile_views": 0,
+   "reach": 227,
+   "profile_views": 1,
    "profile_links_taps": 0,
    "website_clicks": 0
   }
  },
  "posts": [
   {
-   "id": "18099104030329515",
-   "at": "2026-12-24T17:25:57+0000",
+   "id": "18139563665489985",
+   "at": "2026-12-24T19:22:45+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhVvA7zz2Gm/",
-   "post": "compare-wedge-2026-12-25",
-   "kind": "compare",
-   "category": "wedge",
+   "permalink": "https://www.instagram.com/reel/DhV8YMbBv_e/",
+   "post": "tips-putter",
+   "kind": "tips",
+   "category": "putter",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18099104030329515",
+   "at": "2026-12-24T17:25:57+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhVvA7zz2Gm/",
+   "post": "compare-wedge-2026-12-25",
+   "kind": "compare",
+   "category": "wedge",
+   "format": "reel",
+   "likes": 0,
+   "comments": 0,
+   "reach": 63,
+   "views": 97,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4563,
+   "ig_reels_video_view_total_time": 287517,
+   "reels_skip_rate": 37.9,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -681,26 +704,6 @@
    "ig_reels_avg_watch_time": 3789,
    "ig_reels_video_view_total_time": 401691,
    "reels_skip_rate": 68.9
-  },
-  {
-   "id": "17916310917667900",
-   "at": "2026-12-17T10:26:33+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhC9ddbhMYW/",
-   "post": "pick-womens-driver-recommend-pro",
-   "kind": "pick",
-   "category": "driver",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 121,
-   "views": 149,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6278,
-   "ig_reels_video_view_total_time": 753369,
-   "reels_skip_rate": 78.3
   }
  ]
 }
