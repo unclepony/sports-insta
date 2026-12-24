@@ -14,7 +14,7 @@
   "compare-putter": "2026-12-24",
   "tips-wedge": "2026-12-05",
   "pick-driver-recommend-2026-advanced": "2026-12-11",
-  "compare-wedge": "2026-12-04",
+  "compare-wedge": "2026-12-25",
   "tips-putter": "2026-12-04",
   "pick-fairway-wood-recommend-intermediate": "2026-12-13",
   "compare-wood": "2026-12-05",
@@ -2348,7 +2348,16 @@
    "format": "reel",
    "mediaId": "17906823903386465",
    "permalink": "https://www.instagram.com/reel/DhVCDAppvCU/"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "compare-wedge-2026-12-25",
+   "kind": "compare",
+   "category": "wedge",
+   "format": "reel",
+   "mediaId": "18099104030329515",
+   "permalink": "https://www.instagram.com/reel/DhVvA7zz2Gm/"
   }
  ],
- "lastGearKind": "pick"
+ "lastGearKind": "compare"
 }
