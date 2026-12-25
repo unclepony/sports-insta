@@ -12,7 +12,7 @@
   "tips-iron": "2026-12-24",
   "pick-driver-recommend-2026-intermediate": "2026-12-10",
   "compare-putter": "2026-12-24",
-  "tips-wedge": "2026-12-05",
+  "tips-wedge": "2026-12-26",
   "pick-driver-recommend-2026-advanced": "2026-12-11",
   "compare-wedge": "2026-12-25",
   "tips-putter": "2026-12-25",
@@ -2393,7 +2393,16 @@
    "format": "reel",
    "mediaId": "18126205141985415",
    "permalink": "https://www.instagram.com/reel/DhYTHLWqPLP/"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "tips-wedge",
+   "kind": "tips",
+   "category": "wedge",
+   "format": "reel",
+   "mediaId": "17917893762479348",
+   "permalink": "https://www.instagram.com/reel/DhYf0rVhcSC/"
   }
  ],
- "lastGearKind": "compare"
+ "lastGearKind": "tips"
 }
