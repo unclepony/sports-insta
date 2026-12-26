@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T03:13:25.890Z",
+ "fetchedAt": "2026-12-26T10:32:08.567Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -14903,10 +14903,10 @@
     "일반 Z-STAR 디바이드(더 부드러움)와 헷갈리지 않게 상품명을 확인하세요."
    ],
    "pick": {
-    "title": "스릭슨 Z-STAR XV 9 디바이드 골프공 옐로우화이트 3피스 12구 1다즌",
-    "price": 120460,
+    "title": "스릭슨 던롭 골프공 정품볼 3피스 Z-STAR9 XV 디바이드",
+    "price": 38000,
     "rocket": false,
-    "checked": "2026-11-21"
+    "checked": "2026-12-26"
    }
   },
   {
@@ -17201,10 +17201,10 @@
     "Z-STAR 와 Z-STAR XV 사이 성격으로 소개됩니다."
    ],
    "pick": {
-    "title": "던롭 골프공 스릭슨 Z-STAR DIAMOND 1다스 (12구) 2025년 모델 실내 트레이닝 선물 추천 입문 취미 초보 스포츠 용품",
-    "price": 45550,
-    "rocket": false,
-    "checked": "2026-12-01"
+    "title": "스릭슨 던롭 골프공 3피스 Z-STAR9 다이아몬드3",
+    "price": 40000,
+    "rocket": true,
+    "checked": "2026-12-26"
    }
   },
   {
