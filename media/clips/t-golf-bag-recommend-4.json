@@ -1,0 +1,37 @@
+{
+  "template": "tip-v3",
+  "scenes": [
+    {
+      "key": "intro",
+      "dur": 5.5
+    },
+    {
+      "key": "answer",
+      "dur": 13.7
+    },
+    {
+      "key": "outro",
+      "dur": 6.6
+    }
+  ],
+  "episode": "t-golf-bag-recommend-4",
+  "format": "shorts",
+  "type": "tip",
+  "guide": "golf-bag-recommend",
+  "madeAt": "2026-12-29",
+  "dataUpdated": "2026-10-16",
+  "voice": "ko-KR-Neural2-A",
+  "title": "중고 골프백도 괜찮아요, 지퍼·스탠드 다리부터 확인 | 초보 골퍼 골프백 고르기 #shorts",
+  "description": "▶ 골프백 실력별 비교·현재 가격: https://choicegolf.unclepony.com/g/golf-bag-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-bag-recommend-4\n\nQ. 중고 골프백을 사도 되나요?\nA. 골프백은 성능 차이가 나는 용품이 아니라서 중고도 괜찮습니다. 지퍼와 스탠드 다리가 잘 움직이는지, 바닥이 닳거나 찢어지지 않았는지, 어깨끈이 멀쩡한지 확인하고 사세요.\n\n초이스골프 가이드 \"골프백 추천: 스탠드백·캐디백 87종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)\" 의 FAQ 내용을 요약했습니다. 가격·사양은 바뀔 수 있으니 링크에서 확인해 주세요.\n\n▶ 골프백 비교·현재 가격 확인 (초이스골프)\nhttps://choicegolf.unclepony.com/g/golf-bag-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-bag-recommend-4\n\n그림은 초이스골프가 직접 그린 일러스트로 실제 제품과 다릅니다. 배경음도 직접 만들었으며, 한국어 내레이션은 음성 합성(TTS)입니다. 제조사·판매처의 사진·영상·로고는 사용하지 않았습니다.\n\n#골프 #골프백추천 #골프팁",
+  "tags": [
+    "골프백 추천",
+    "중고 골프백",
+    "중고 골프용품",
+    "골프백 고르는 법",
+    "골프 팁",
+    "초이스골프"
+  ],
+  "categoryId": "17",
+  "link": "https://choicegolf.unclepony.com/g/golf-bag-recommend?utm_source=youtube&utm_medium=video&utm_campaign=t-golf-bag-recommend-4",
+  "linkLabel": "실력별 전체 비교"
+}
