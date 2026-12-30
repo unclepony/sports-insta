@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
- "capturedAt": "2026-12-30T18:11:56.827Z",
+ "capturedAt": "2026-12-30T20:03:55.516Z",
  "account": {
   "followers": 11,
-  "mediaCount": 275,
+  "mediaCount": 276,
   "username": "choicegolfgear",
-  "reach": 287,
+  "reach": 327,
   "profile_views": 2,
   "profile_links_taps": 0,
   "website_clicks": 0,
@@ -14,7 +14,7 @@
   "biography": "골프소식",
   "yesterday": {
    "day": "2026-12-30",
-   "reach": 10,
+   "reach": 48,
    "profile_views": 1,
    "profile_links_taps": 0,
    "website_clicks": 0
@@ -22,13 +22,13 @@
  },
  "posts": [
   {
-   "id": "18170575489491801",
-   "at": "2026-12-30T18:09:08+0000",
+   "id": "18157881166511730",
+   "at": "2026-12-30T20:02:42+0000",
    "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhlQuY9qqRw/",
-   "post": "compare-glove-2026-12-31",
-   "kind": "compare",
-   "category": "glove",
+   "permalink": "https://www.instagram.com/reel/DhlduMOsUBQ/",
+   "post": "tips-bag",
+   "kind": "tips",
+   "category": "bag",
    "format": "reel",
    "likes": 0,
    "comments": 0,
@@ -40,6 +40,29 @@
    "ig_reels_avg_watch_time": 0,
    "ig_reels_video_view_total_time": 0,
    "reels_skip_rate": 0,
+   "profile_visits": null,
+   "follows": null,
+   "recentComments": []
+  },
+  {
+   "id": "18170575489491801",
+   "at": "2026-12-30T18:09:08+0000",
+   "type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhlQuY9qqRw/",
+   "post": "compare-glove-2026-12-31",
+   "kind": "compare",
+   "category": "glove",
+   "format": "reel",
+   "likes": 1,
+   "comments": 0,
+   "reach": 38,
+   "views": 59,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4331,
+   "ig_reels_video_view_total_time": 160250,
+   "reels_skip_rate": 32.1,
    "profile_visits": null,
    "follows": null,
    "recentComments": []
@@ -681,26 +704,6 @@
    "ig_reels_avg_watch_time": 5804,
    "ig_reels_video_view_total_time": 621055,
    "reels_skip_rate": 49.5
-  },
-  {
-   "id": "18461854630135706",
-   "at": "2026-12-23T10:46:53+0000",
-   "type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhScjT7siKk/",
-   "post": "pick-golf-bag-recommend",
-   "kind": "pick",
-   "category": "bag",
-   "format": "reel",
-   "likes": 0,
-   "comments": 0,
-   "reach": 104,
-   "views": 112,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3564,
-   "ig_reels_video_view_total_time": 370753,
-   "reels_skip_rate": 76
   }
  ]
 }
