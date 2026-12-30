@@ -37,7 +37,7 @@
   "compare-bag": "2026-12-30",
   "tips-glove": "2026-12-11",
   "pick-utility-recommend-advanced": "2026-12-15",
-  "compare-glove": "2026-12-10",
+  "compare-glove": "2026-12-31",
   "tips-bag": "2026-12-10",
   "pick-womens-fairway-wood-recommend-beginner": "2026-12-17",
   "compare-gps": "2026-12-10",
@@ -2565,7 +2565,16 @@
    "format": "reel",
    "mediaId": "18022639556747007",
    "permalink": "https://www.instagram.com/reel/Dhkg_hThcGi/"
+  },
+  {
+   "date": "2026-12-31",
+   "id": "compare-glove-2026-12-31",
+   "kind": "compare",
+   "category": "glove",
+   "format": "reel",
+   "mediaId": "18170575489491801",
+   "permalink": "https://www.instagram.com/reel/DhlQuY9qqRw/"
   }
  ],
- "lastGearKind": "pick"
+ "lastGearKind": "compare"
 }
