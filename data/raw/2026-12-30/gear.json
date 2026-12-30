@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T03:36:48.243Z",
+ "fetchedAt": "2026-12-30T11:10:48.471Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -12828,10 +12828,10 @@
     "샤프트·플렉스는 판매처 확인"
    ],
    "pick": {
-    "title": "엘로드 다이너스 9 골드 유틸리티 우드 여성",
+    "title": "엘로드 다이너스9 여성용 유틸리티 다이너스 골프 DYNAS HYBRID",
     "price": 450000,
     "rocket": false,
-    "checked": "2026-12-16"
+    "checked": "2026-12-30"
    }
   },
   {
@@ -22315,6 +22315,72 @@
     "price": 1025430,
     "rocket": false,
     "checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "ping-cb-u2504-cart",
+   "category": "bag",
+   "name": "핑 어센틱 카트 캐디백 CB-U2504 (2026)",
+   "summary": "핑 어센틱 카트 캐디백 CB-U2504 (2026)(상품명). 무게·칸 수는 판매처 확인.",
+   "points": [
+    "캐디백(상품명)",
+    "품번 U2504(상품명)",
+    "핑"
+   ],
+   "pick": {
+    "title": "PING 남성용 골프 카트백 캐디백 CB-U2504 어센틱 카트 트리코 38652 - 색상 네이비x화이트 골프백 추천 674547",
+    "price": 595000,
+    "rocket": false,
+    "checked": "2026-12-30"
+   }
+  },
+  {
+   "id": "ping-cb-u2503-cart",
+   "category": "bag",
+   "name": "핑 애리조나 캐주얼 캐디백 CB-U2503 (2026)",
+   "summary": "핑 애리조나 캐주얼 캐디백 CB-U2503 (2026)(상품명). 무게·칸 수는 판매처 확인.",
+   "points": [
+    "캐디백(상품명)",
+    "품번 U2503(상품명)",
+    "핑"
+   ],
+   "pick": {
+    "title": "핑 애리조나 캐주얼 캐디백 CB-U2503 9.5형",
+    "price": 451300,
+    "rocket": false,
+    "checked": "2026-12-30"
+   }
+  },
+  {
+   "id": "volvik-vbdb-prime-weaving-women-cart",
+   "category": "bag",
+   "name": "볼빅 VBDB 프라임 위빙 바퀴형 여성 캐디백",
+   "summary": "볼빅 VBDB 프라임 위빙 바퀴형 여성 캐디백(상품명). 무게·칸 수는 판매처 확인.",
+   "points": [
+    "캐디백(상품명)",
+    "볼빅"
+   ],
+   "pick": {
+    "title": "볼빅 여성용 프라임 위빙 바퀴형 캐디백 골프백",
+    "price": 253000,
+    "rocket": false,
+    "checked": "2026-12-30"
+   }
+  },
+  {
+   "id": "mizuno-k1lo-stand",
+   "category": "bag",
+   "name": "미즈노 K1-LO 경량 스탠드백",
+   "summary": "미즈노 K1-LO 경량 스탠드백(상품명). 무게·칸 수는 판매처 확인.",
+   "points": [
+    "스탠드백(상품명)",
+    "미즈노"
+   ],
+   "pick": {
+    "title": "미즈노 캐디백 K1-L0 스탠드백 남성 초경량골프백 1.5kg 5색",
+    "price": 375000,
+    "rocket": false,
+    "checked": "2026-12-30"
    }
   }
  ],
@@ -40510,7 +40576,7 @@
   },
   {
    "slug": "golf-bag-recommend",
-   "title": "골프백 추천: 스탠드백·캐디백 87종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)",
+   "title": "골프백 추천: 스탠드백·캐디백 91종 비교 (타이틀리스트·핑·캘러웨이·테일러메이드·썬마운틴·PXG)",
    "gender": "공용",
    "updated": "2026-10-16",
    "criteria": [
@@ -42312,6 +42378,82 @@
      "scores": [
       3,
       4,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "ping-cb-u2504-cart",
+     "skill": null,
+     "role": "핑 9인치 캐디백",
+     "forWhom": "후드 커버가 있는 핑 캐디백을 찾는 분",
+     "pros": [
+      "핑 CB-U2504 어센틱 카트 캐디백(2026년 모델)입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "핑 캐디백을 원하는 분께",
+     "scores": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "ping-cb-u2503-cart",
+     "skill": null,
+     "role": "핑 캐주얼 캐디백",
+     "forWhom": "가볍고 캐주얼한 핑 캐디백을 찾는 분",
+     "pros": [
+      "핑 CB-U2503 애리조나 캐주얼 캐디백(2026년 모델)입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "캐주얼한 핑 캐디백을 원하는 분께",
+     "scores": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "volvik-vbdb-prime-weaving-women-cart",
+     "skill": null,
+     "role": "볼빅 여성 휠 캐디백",
+     "forWhom": "바퀴 달린 여성 캐디백을 찾는 분",
+     "pros": [
+      "볼빅 여성용 프라임 위빙 바퀴형 캐디백(상품명)입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "끌고 다니기 쉬운 여성 캐디백을 원하는 분께",
+     "scores": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "id": "mizuno-k1lo-stand",
+     "skill": null,
+     "role": "미즈노 경량 스탠드백",
+     "forWhom": "가볍게 메고 걷는 스탠드백을 찾는 분",
+     "pros": [
+      "미즈노 K1-LO 경량 스탠드백, 카본 스탠드 다리(제조사)입니다"
+     ],
+     "cons": [
+      "칸 수·무게는 판매처 확인"
+     ],
+     "verdict": "메고 걷는 라운드가 많은 분께",
+     "scores": [
+      2,
+      5,
       3,
       3
      ]

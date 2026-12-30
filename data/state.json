@@ -105,7 +105,8 @@
   "clip-t-driver-recommend-2026-2": "2026-12-02",
   "tour-pga-401850982": "2026-12-07",
   "tour-pga-401909147": "2026-12-14",
-  "pick-golf-shoes-recommend-advanced": "2026-12-24"
+  "pick-golf-shoes-recommend-advanced": "2026-12-24",
+  "pick-golf-watch-recommend-advanced": "2026-12-30"
  },
  "history": [
   {
@@ -2555,6 +2556,15 @@
    "format": "reel",
    "mediaId": "17888348808627362",
    "permalink": "https://www.instagram.com/reel/DhjtCrCx22S/"
+  },
+  {
+   "date": "2026-12-30",
+   "id": "pick-golf-watch-recommend-advanced",
+   "kind": "pick",
+   "category": "gps",
+   "format": "reel",
+   "mediaId": "18022639556747007",
+   "permalink": "https://www.instagram.com/reel/Dhkg_hThcGi/"
   }
  ],
  "lastGearKind": "pick"
