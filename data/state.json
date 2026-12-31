@@ -13,7 +13,7 @@
   "pick-driver-recommend-2026-intermediate": "2026-12-31",
   "compare-putter": "2026-12-24",
   "tips-wedge": "2026-12-26",
-  "pick-driver-recommend-2026-advanced": "2026-12-11",
+  "pick-driver-recommend-2026-advanced": "2027-01-01",
   "compare-wedge": "2026-12-25",
   "tips-putter": "2026-12-25",
   "pick-fairway-wood-recommend-intermediate": "2026-12-13",
@@ -2610,7 +2610,16 @@
    "format": "reel",
    "mediaId": "17928650403459940",
    "permalink": "https://www.instagram.com/reel/Dhn0odHucAJ/"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "pick-driver-recommend-2026-advanced",
+   "kind": "pick",
+   "category": "driver",
+   "format": "reel",
+   "mediaId": "17904912432611999",
+   "permalink": "https://www.instagram.com/reel/DhoE5eogEO-/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }
