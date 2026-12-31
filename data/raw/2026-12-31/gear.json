@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T03:47:46.679Z",
+ "fetchedAt": "2026-12-31T11:28:46.520Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -6652,9 +6652,9 @@
    ],
    "pick": {
     "title": "스릭슨 올웨더 남성 골프 글러브",
-    "price": 41500,
+    "price": 34300,
     "rocket": false,
-    "checked": "2026-12-12"
+    "checked": "2026-12-31"
    }
   },
   {
@@ -19708,10 +19708,10 @@
     "방수 여부 판매처 확인"
    ],
    "pick": {
-    "title": "미즈노 골프화 네오임팩트 에너지 보아 3E 방수 발볼넓은 26FW신상",
-    "price": 239000,
+    "title": "미즈노 네오 임팩트 에너지 보아 남성 스파이크리스 3E 골프화 2026 모델",
+    "price": 183740,
     "rocket": false,
-    "checked": "2026-12-19"
+    "checked": "2026-12-31"
    }
   },
   {
