@@ -44,7 +44,7 @@
   "tips-launch": "2026-12-12",
   "pick-utility-recommend-pro": "2026-12-16",
   "compare-practice": "2026-12-12",
-  "tips-gps": "2026-12-11",
+  "tips-gps": "2027-01-01",
   "pick-womens-fairway-wood-recommend-intermediate": "2026-12-18",
   "compare-launch": "2027-01-01",
   "tips-practice": "2026-12-13",
@@ -2628,7 +2628,16 @@
    "format": "reel",
    "mediaId": "18045608555888971",
    "permalink": "https://www.instagram.com/reel/Dho4lg7Bs7J/"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "tips-gps",
+   "kind": "tips",
+   "category": "gps",
+   "format": "reel",
+   "mediaId": "18157407469591653",
+   "permalink": "https://www.instagram.com/reel/DhpuXt7hzGY/"
   }
  ],
- "lastGearKind": "compare"
+ "lastGearKind": "tips"
 }
