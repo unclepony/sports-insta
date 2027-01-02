@@ -106,7 +106,8 @@
   "tour-pga-401850982": "2026-12-07",
   "tour-pga-401909147": "2026-12-14",
   "pick-golf-shoes-recommend-advanced": "2026-12-24",
-  "pick-golf-watch-recommend-advanced": "2026-12-30"
+  "pick-golf-watch-recommend-advanced": "2026-12-30",
+  "pick-golf-glove-recommend-beginner": "2027-01-02"
  },
  "history": [
   {
@@ -2664,7 +2665,16 @@
    "format": "reel",
    "mediaId": "18113971309954994",
    "permalink": "https://www.instagram.com/reel/DhrbPPnCWj3/"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "pick-golf-glove-recommend-beginner",
+   "kind": "pick",
+   "category": "glove",
+   "format": "reel",
+   "mediaId": "18120906533172591",
+   "permalink": "https://www.instagram.com/reel/DhsMcjCtU8_/"
   }
  ],
- "lastGearKind": "tips"
+ "lastGearKind": "pick"
 }

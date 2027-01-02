@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T03:35:05.107Z",
+ "fetchedAt": "2027-01-02T10:44:42.297Z",
  "source": "golf-price config (products.json, picks.json)",
  "categories": [
   {
@@ -3462,10 +3462,10 @@
    "min": 170000,
    "max": 520000,
    "pick": {
-    "title": "혼마 3스타 베레스 아이주 유틸리티 우드 여성용",
-    "price": 420000,
+    "title": "여성 혼마 3스타 베레스 아이주 AIZU 유틸리티 하이브리드 22도 샤프트 L 강도",
+    "price": 396800,
     "rocket": false,
-    "checked": "2026-12-03"
+    "checked": "2027-01-02"
    }
   },
   {
